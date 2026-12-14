@@ -1,0 +1,8 @@
+# Used by Streamlit Community Cloud to run app.py
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+plotly>=5.24
+streamlit>=1.68
+pyshp>=2.3
+shapely>=2.0

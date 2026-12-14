@@ -1,0 +1,39 @@
+{
+  "cameras_mapped": 1303,
+  "flock_share_pct": 89.6,
+  "residents": 1903297,
+  "pct_residents_near_camera": 48.2,
+  "pct_near_lowest_income_fifth": 68.3,
+  "pct_near_highest_income_fifth": 35.5,
+  "san_jose_pct_near_lowest_fifth": 76.7,
+  "san_jose_pct_near_highest_fifth": 32.9,
+  "pct_near_by_group_county": {
+    "Hispanic or Latino": 54.6,
+    "Asian": 47.4,
+    "White": 43.5,
+    "Black": 55.2,
+    "Other or multiracial": 46.5
+  },
+  "portal_agencies": 16,
+  "portal_cameras_total": 932,
+  "plates_30d_total": 8404496,
+  "hotlist_hits_30d_total": 202521,
+  "max_shares_with": 352,
+  "sharing_links_outside_ca": 0,
+  "radius_m": 500,
+  "common_recipients_of_big_sharers": {
+    "agencies": [
+      "campbell-ca-pd",
+      "gilroy-ca-pd",
+      "san-jose-ca-pd",
+      "santa-clara-ca-pd"
+    ],
+    "common_recipients": 286
+  },
+  "sources": {
+    "cameras_file_downloaded": "2026-12-13",
+    "portal_snapshot_generated": "2026-12-07",
+    "acs": "American Community Survey 2019-2023 5-year estimates",
+    "boundaries": "Census cartographic boundary files 2023"
+  }
+}

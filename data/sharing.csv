@@ -1,0 +1,1661 @@
+agency_id,recipient_id,recipient,recipient_state,recipient_type
+campbell-ca-pd,alameda-ca-pd,Alameda CA PD,CA,pd
+campbell-ca-pd,alameda-county-ca-so,Alameda County CA SO,CA,so
+campbell-ca-pd,alhambra-ca-pd,Alhambra CA PD,CA,pd
+campbell-ca-pd,amador-county-ca-so,Amador County CA Sheriff's Office,CA,so
+campbell-ca-pd,anaheim-ca-pd,Anaheim CA PD,CA,pd
+campbell-ca-pd,anderson-ca-pd,Anderson CA PD,CA,pd
+campbell-ca-pd,angels-camp-ca-pd,Angels Camp CA PD,CA,pd
+campbell-ca-pd,antioch-ca-pd,Antioch CA PD,CA,pd
+campbell-ca-pd,arcadia-ca-pd,Arcadia CA PD,CA,pd
+campbell-ca-pd,atherton-ca-pd,Atherton CA PD,CA,pd
+campbell-ca-pd,atwater-ca-pd,Atwater CA PD,CA,pd
+campbell-ca-pd,auburn-ca-pd,Auburn CA PD,CA,pd
+campbell-ca-pd,avenal-ca-pd,Avenal CA PD,CA,pd
+campbell-ca-pd,azusa-ca-pd,Azusa CA PD,CA,pd
+campbell-ca-pd,bakersfield-ca-pd,Bakersfield CA PD,CA,pd
+campbell-ca-pd,baldwin-park-ca-pd,Baldwin Park CA PD,CA,pd
+campbell-ca-pd,barstow-ca-pd,Barstow CA PD,CA,pd
+campbell-ca-pd,bear-valley-springs-ca-pd,Bear Valley Springs CA PD,CA,pd
+campbell-ca-pd,beaumont-ca-pd,Beaumont CA PD,CA,pd
+campbell-ca-pd,bell-ca-pd,Bell CA PD,CA,pd
+campbell-ca-pd,bell-gardens-ca-pd,Bell Gardens CA PD,CA,pd
+campbell-ca-pd,belmont-ca-pd,Belmont CA PD,CA,pd
+campbell-ca-pd,belvedere-ca-pd,Belvedere CA PD,CA,pd
+campbell-ca-pd,benicia-ca-pd,Benicia CA PD,CA,pd
+campbell-ca-pd,berkeley-ca-pd,Berkeley CA PD,CA,pd
+campbell-ca-pd,beverly-hills-ca-pd,Beverly Hills CA PD,CA,pd
+campbell-ca-pd,blue-lake-rancheria-tribal-pd,Blue Lake Rancheria Tribal PD,,pd
+campbell-ca-pd,blythe-ca-pd,Blythe CA PD,CA,pd
+campbell-ca-pd,brawley-ca-pd,Brawley CA PD,CA,pd
+campbell-ca-pd,brentwood-ca-pd,Brentwood CA PD,CA,pd
+campbell-ca-pd,brisbane-ca-pd,Brisbane CA PD,CA,pd
+campbell-ca-pd,buena-park-ca-pd,Buena Park CA PD,CA,pd
+campbell-ca-pd,burbank-airport-ca-pd,Burbank Airport CA PD,CA,pd
+campbell-ca-pd,burbank-ca-pd,Burbank CA PD,CA,pd
+campbell-ca-pd,burlingame-ca-pd,Burlingame CA PD,CA,pd
+campbell-ca-pd,ca-iipay-nation-of-santa-ysabel,CA Iipay Nation of Santa Ysabel,CA,other
+campbell-ca-pd,cal-fire,Cal Fire,,other
+campbell-ca-pd,calexico-ca-pd,Calexico CA PD,CA,pd
+campbell-ca-pd,california-department-of-corrections,California Department of Corrections,CA,other
+campbell-ca-pd,california-department-of-fish-wildlife-ca,California Department of Fish & Wildlife (CA),CA,other
+campbell-ca-pd,california-highway-patrol,California Highway Patrol,CA,other
+campbell-ca-pd,california-state-parks,California State Parks,CA,other
+campbell-ca-pd,california-state-university-long-beach-campus-pd,California State University Long Beach Campus PD,,pd
+campbell-ca-pd,calistoga-ca-pd,Calistoga CA PD,CA,pd
+campbell-ca-pd,capitola-ca-pd,Capitola CA PD,CA,pd
+campbell-ca-pd,carmel-ca-pd,Carmel CA PD,CA,pd
+campbell-ca-pd,cathedral-city-ca-pd,Cathedral City CA PD,CA,pd
+campbell-ca-pd,cerritos-college-ca-pd,Cerritos College CA PD,CA,school
+campbell-ca-pd,chino-ca-pd,Chino CA PD,CA,pd
+campbell-ca-pd,chula-vista-ca-pd,Chula Vista CA PD,CA,pd
+campbell-ca-pd,citrus-heights-ca-pd,Citrus Heights CA PD,CA,pd
+campbell-ca-pd,city-of-agoura-hills-ca-lasd,City of Agoura Hills CA (LASD),CA,other
+campbell-ca-pd,city-of-commerce-ca-lasd,City of Commerce CA (LASD),CA,other
+campbell-ca-pd,city-of-diamond-bar-ca-lasd,City of Diamond Bar CA (LASD),CA,other
+campbell-ca-pd,city-of-duarte-ca-lasd,City of Duarte CA (LASD),CA,other
+campbell-ca-pd,city-of-lemoore-ca,City of Lemoore CA,CA,other
+campbell-ca-pd,city-of-pico-rivera-ca-lasd,City of Pico Rivera CA (LASD),CA,other
+campbell-ca-pd,city-of-riverside-ca-pd,City of Riverside CA PD,CA,pd
+campbell-ca-pd,city-of-rosemead-ca-lasd,City of Rosemead CA (LASD),CA,other
+campbell-ca-pd,city-of-santa-clarita-ca-lasd,City of Santa Clarita CA (LASD),CA,other
+campbell-ca-pd,city-of-south-el-monte-ca-lasd,City of South El Monte CA (LASD),CA,other
+campbell-ca-pd,city-of-walnut-ca-lasd,City of Walnut CA (LASD),CA,other
+campbell-ca-pd,city-of-west-hollywood-ca-lasd,City of West Hollywood CA (LASD),CA,other
+campbell-ca-pd,claremont-ca-pd,Claremont CA PD,CA,pd
+campbell-ca-pd,clayton-ca-pd,Clayton CA PD,CA,pd
+campbell-ca-pd,clearlake-ca-pd,Clearlake CA PD,CA,pd
+campbell-ca-pd,cloverdale-ca-pd,Cloverdale CA PD,CA,pd
+campbell-ca-pd,colma-ca-pd,Colma CA PD,CA,pd
+campbell-ca-pd,colton-ca-pd,Colton CA PD,CA,pd
+campbell-ca-pd,colusa-ca-pd,Colusa CA PD,CA,pd
+campbell-ca-pd,concord-ca-pd,Concord CA PD,CA,pd
+campbell-ca-pd,contra-costa-county-ca-so,Contra Costa County CA SO,CA,so
+campbell-ca-pd,corcoran-ca-pd,Corcoran CA PD,CA,pd
+campbell-ca-pd,corona-ca-pd,Corona CA PD,CA,pd
+campbell-ca-pd,coronado-ca-pd,Coronado CA PD,CA,pd
+campbell-ca-pd,costa-mesa-ca-pd,Costa Mesa CA PD,CA,pd
+campbell-ca-pd,cotati-ca-pd,Cotati CA PD,CA,pd
+campbell-ca-pd,covina-ca-pd,Covina CA PD,CA,pd
+campbell-ca-pd,culver-city-ca-pd,Culver City CA PD,CA,pd
+campbell-ca-pd,cypress-ca-pd,Cypress CA PD,CA,pd
+campbell-ca-pd,daly-city-ca-pd,Daly City CA PD,CA,pd
+campbell-ca-pd,danville-ca-pd,Danville CA PD,CA,pd
+campbell-ca-pd,del-norte-county-ca-so,Del Norte County CA SO,CA,so
+campbell-ca-pd,delano-ca-pd,Delano CA PD,CA,pd
+campbell-ca-pd,desert-hot-springs-ca-pd,Desert Hot Springs CA PD,CA,pd
+campbell-ca-pd,dinuba-ca-pd,Dinuba CA PD,CA,pd
+campbell-ca-pd,dixon-ca-pd,Dixon CA PD,CA,pd
+campbell-ca-pd,downey-ca-pd,Downey PD CA,CA,pd
+campbell-ca-pd,dublin-ca-pd,Dublin CA PD,CA,pd
+campbell-ca-pd,east-bay-parks-ca-pd,East Bay Parks CA PD,CA,pd
+campbell-ca-pd,east-palo-alto-ca-pd,East Palo Alto CA PD,CA,pd
+campbell-ca-pd,el-cajon-ca-pd,El Cajon CA PD,CA,pd
+campbell-ca-pd,el-centro-ca-pd,El Centro CA PD,CA,pd
+campbell-ca-pd,el-dorado-county-ca-so,El Dorado County CA SO,CA,so
+campbell-ca-pd,el-monte-ca-pd,El Monte CA PD,CA,pd
+campbell-ca-pd,el-segundo-ca-pd,El Segundo CA PD,CA,pd
+campbell-ca-pd,elk-grove-ca-pd,Elk Grove CA PD,CA,pd
+campbell-ca-pd,emeryville-ca-pd,Emeryville CA PD,CA,pd
+campbell-ca-pd,escalon-ca-pd,Escalon CA PD,CA,pd
+campbell-ca-pd,escondido-ca-pd,Escondido CA PD,CA,pd
+campbell-ca-pd,fairfield-ca-pd,Fairfield CA PD,CA,pd
+campbell-ca-pd,folsom-ca-pd,Folsom CA PD,CA,pd
+campbell-ca-pd,fontana-ca-pd,Fontana CA PD,CA,pd
+campbell-ca-pd,foothill-deanza-ca-pd,Foothill-DeAnza CA PD,CA,pd
+campbell-ca-pd,fort-bragg-ca-pd,Fort Bragg CA PD,CA,pd
+campbell-ca-pd,foster-city-ca-pd,Foster City CA PD,CA,pd
+campbell-ca-pd,fountain-valley-ca-pd,Fountain Valley CA PD,CA,pd
+campbell-ca-pd,fowler-ca-pd,Fowler CA PD,CA,pd
+campbell-ca-pd,fremont-ca-pd,Fremont CA PD,CA,pd
+campbell-ca-pd,fresno-ca-pd,Fresno CA PD,CA,pd
+campbell-ca-pd,fullerton-ca-pd,Fullerton CA PD,CA,pd
+campbell-ca-pd,galt-ca-pd,Galt CA PD,CA,pd
+campbell-ca-pd,garden-grove-ca-pd,Garden Grove CA PD,CA,pd
+campbell-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+campbell-ca-pd,glendora-ca-pd,Glendora (CA) PD,CA,pd
+campbell-ca-pd,greenfield-ca-pd,Greenfield CA PD,CA,pd
+campbell-ca-pd,grover-beach-ca-pd,Grover Beach CA PD,CA,pd
+campbell-ca-pd,gustine-ca-pd,Gustine PD CA,CA,pd
+campbell-ca-pd,hanford-ca-pd,Hanford CA PD,CA,pd
+campbell-ca-pd,hayward-ca-pd,Hayward CA PD,CA,pd
+campbell-ca-pd,hemet-ca-pd,Hemet CA PD,CA,pd
+campbell-ca-pd,hercules-ca-pd,Hercules CA PD,CA,pd
+campbell-ca-pd,hermosa-beach-ca-pd,Hermosa Beach PD CA,CA,pd
+campbell-ca-pd,hillsborough-ca-pd,Hillsborough CA PD,CA,pd
+campbell-ca-pd,hollister-ca-pd,Hollister CA PD,CA,pd
+campbell-ca-pd,humboldt-county-ca-so,Humboldt County CA SO,CA,so
+campbell-ca-pd,huntington-beach-ca-pd,Huntington Beach CA PD,CA,pd
+campbell-ca-pd,imperial-city-ca-pd,Imperial City CA PD,CA,pd
+campbell-ca-pd,imperial-county-ca-so,Imperial County CA SO,CA,so
+campbell-ca-pd,indio-ca-pd,Indio CA PD,CA,pd
+campbell-ca-pd,irvine-ca-pd,Irvine CA PD,CA,pd
+campbell-ca-pd,irwindale-ca-pd,Irwindale CA PD,CA,pd
+campbell-ca-pd,kerman-ca-pd,Kerman CA PD,CA,pd
+campbell-ca-pd,kern-county-ca-so,Kern County CA SO,CA,so
+campbell-ca-pd,kings-county-ca-das-office,Kings County CA DAs Office,CA,other
+campbell-ca-pd,kings-county-ca-so,Kings County CA SO,CA,so
+campbell-ca-pd,la-canada-flintridge-ca-lasd,La Canada Flintridge CA (LASD),CA,other
+campbell-ca-pd,la-habra-ca-pd,La Habra CA PD,CA,pd
+campbell-ca-pd,la-mesa-ca-pd,La Mesa CA PD,CA,pd
+campbell-ca-pd,la-verne-ca-pd,La Verne CA PD,CA,pd
+campbell-ca-pd,laguna-beach-ca-pd,Laguna Beach CA PD,CA,pd
+campbell-ca-pd,lake-county-ca-so,Lake County CA SO,CA,so
+campbell-ca-pd,lakeport-ca-pd,Lakeport CA PD,CA,pd
+campbell-ca-pd,lancaster-ca-pd,Lancaster CA PD,CA,pd
+campbell-ca-pd,lathrop-ca-pd,Lathrop CA PD,CA,pd
+campbell-ca-pd,lincoln-ca-pd,Lincoln CA PD,CA,pd
+campbell-ca-pd,livermore-ca-pd,Livermore CA PD,CA,pd
+campbell-ca-pd,livingston-ca-pd,Livingston CA PD,CA,pd
+campbell-ca-pd,lodi-ca-pd,Lodi CA PD,CA,pd
+campbell-ca-pd,lompoc-ca-pd,Lompoc CA PD,CA,pd
+campbell-ca-pd,los-alamitos-ca-pd,Los Alamitos PD CA,CA,pd
+campbell-ca-pd,los-altos-ca-pd,Los Altos CA PD,CA,pd
+campbell-ca-pd,los-angeles-ca-pd,Los Angeles CA PD,CA,pd
+campbell-ca-pd,los-angeles-county-ca-sd,Los Angeles County CA SD,CA,other
+campbell-ca-pd,los-angeles-port-police-ca,Los Angeles Port Police CA,CA,other
+campbell-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+campbell-ca-pd,madera-ca-pd,Madera CA PD,CA,pd
+campbell-ca-pd,madera-county-ca-so,Madera County SO CA,CA,so
+campbell-ca-pd,manteca-ca-pd,Manteca CA PD,CA,pd
+campbell-ca-pd,marin-county-ca-da,Marin County CA DA,CA,other
+campbell-ca-pd,marin-county-ca-so,Marin County CA SO,CA,so
+campbell-ca-pd,marina-ca-pd,Marina CA PD,CA,pd
+campbell-ca-pd,mcfarland-ca-pd,McFarland CA PD,CA,pd
+campbell-ca-pd,mendocino-county-ca-so,Mendocino County CA SO,CA,so
+campbell-ca-pd,mendota-ca-pd,Mendota CA PD,CA,pd
+campbell-ca-pd,menifee-ca-pd,Menifee CA PD,CA,pd
+campbell-ca-pd,menlo-park-ca-pd,Menlo Park CA PD,CA,pd
+campbell-ca-pd,merced-county-ca-so,Merced County CA SO,CA,so
+campbell-ca-pd,mill-valley-ca-pd,Mill Valley CA PD,CA,pd
+campbell-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+campbell-ca-pd,modoc-county-ca-so,Modoc County CA SO,CA,so
+campbell-ca-pd,montclair-ca-pd,Montclair CA PD,CA,pd
+campbell-ca-pd,monterey-ca-pd,Monterey CA PD,CA,pd
+campbell-ca-pd,monterey-county-district-attorneys-office,Monterey County District Attorney's Office,,other
+campbell-ca-pd,monterey-park-ca-pd,Monterey Park CA PD,CA,pd
+campbell-ca-pd,moraga-ca-pd,Moraga CA PD,CA,pd
+campbell-ca-pd,morgan-hill-ca-pd,Morgan Hill CA PD,CA,pd
+campbell-ca-pd,murrieta-ca-pd,Murrieta CA PD,CA,pd
+campbell-ca-pd,napa-ca-pd,Napa CA PD,CA,pd
+campbell-ca-pd,napa-county-ca-so,Napa County CA SO,CA,so
+campbell-ca-pd,national-city-ca-pd,National City CA PD,CA,pd
+campbell-ca-pd,ncric,NCRIC,,other
+campbell-ca-pd,nevada-city-ca-pd,Nevada City CA PD,CA,pd
+campbell-ca-pd,nevada-county-ca-so,Nevada County CA SO,CA,so
+campbell-ca-pd,newark-ca-pd,Newark CA PD,CA,pd
+campbell-ca-pd,newport-beach-ca-pd,Newport Beach CA PD,CA,pd
+campbell-ca-pd,novato-ca-pd,Novato CA PD,CA,pd
+campbell-ca-pd,oakland-ca-pd,Oakland CA PD,CA,pd
+campbell-ca-pd,oakley-ca-pd,Oakley CA PD,CA,pd
+campbell-ca-pd,ontario-ca-pd,Ontario CA PD,CA,pd
+campbell-ca-pd,orange-ca-pd,Orange CA PD,CA,pd
+campbell-ca-pd,orange-county-ca-da-office,Orange County (CA) DA Office,CA,other
+campbell-ca-pd,orange-county-ca-so,Orange County SO CA,CA,so
+campbell-ca-pd,orange-county-fire-authority-ca,Orange County Fire Authority (CA),CA,other
+campbell-ca-pd,oroville-ca-pd,Oroville CA PD,CA,pd
+campbell-ca-pd,pacific-grove-ca-pd,Pacific Grove CA PD,CA,pd
+campbell-ca-pd,pacifica-ca-pd,Pacifica CA PD,CA,pd
+campbell-ca-pd,palm-springs-ca-pd,Palm Springs CA PD,CA,pd
+campbell-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+campbell-ca-pd,pasadena-ca-pd,Pasadena CA PD,CA,pd
+campbell-ca-pd,petaluma-ca-pd,Petaluma CA PD,CA,pd
+campbell-ca-pd,piedmont-ca-pd,Piedmont CA PD,CA,pd
+campbell-ca-pd,placentia-ca-pd,Placentia CA PD,CA,pd
+campbell-ca-pd,placer-county-ca-da-office,Placer County CA DA Office,CA,other
+campbell-ca-pd,placer-county-ca-so,Placer County CA SO,CA,so
+campbell-ca-pd,pleasant-hill-ca-pd,Pleasant Hill CA PD,CA,pd
+campbell-ca-pd,pleasanton-ca-pd,Pleasanton CA PD,CA,pd
+campbell-ca-pd,port-of-stockton-ca-pd,Port of Stockton CA PD,CA,pd
+campbell-ca-pd,porterville-ca-pd,Porterville CA PD,CA,pd
+campbell-ca-pd,redding-ca-pd,Redding PD - CA,CA,pd
+campbell-ca-pd,redondo-beach-ca-pd,Redondo Beach CA PD,CA,pd
+campbell-ca-pd,redwood-city-ca-pd,Redwood City CA PD,CA,pd
+campbell-ca-pd,reedley-ca-pd,Reedley CA PD,CA,pd
+campbell-ca-pd,rialto-ca-pd,Rialto PD CA,CA,pd
+campbell-ca-pd,richmond-ca-pd,Richmond CA PD,CA,pd
+campbell-ca-pd,ridgecrest-ca-pd,Ridgecrest CA PD,CA,pd
+campbell-ca-pd,rio-hondo-college-ca-pd,Rio Hondo College PD CA,CA,pd
+campbell-ca-pd,rio-vista-ca-pd,Rio Vista CA PD,CA,pd
+campbell-ca-pd,riv-co-arson-tf-ca-pd,RIV CO ARSON TF CA PD,CA,pd
+campbell-ca-pd,riverside-co-ca-dpss,Riverside Co CA DPSS,CA,other
+campbell-ca-pd,riverside-county-ca-district-attorney,Riverside County CA District Attorney,CA,other
+campbell-ca-pd,riverside-county-ca-so,Riverside County CA SO,CA,so
+campbell-ca-pd,rocklin-ca-pd,Rocklin CA PD,CA,pd
+campbell-ca-pd,rohnert-park-department-of-public-safety-ca,Rohnert Park Department of Public Safety (CA),CA,other
+campbell-ca-pd,roseville-ca-pd,Roseville CA PD,CA,pd
+campbell-ca-pd,sacramento-ca-da,Sacramento CA DA,CA,other
+campbell-ca-pd,salinas-ca-pd,Salinas CA PD,CA,pd
+campbell-ca-pd,san-benito-county-ca-so,San Benito County SO CA,CA,so
+campbell-ca-pd,san-bernardino-ca-pd,San Bernardino CA PD,CA,pd
+campbell-ca-pd,san-bernardino-community-college-ca-pd,San Bernardino Community College CA PD,CA,school
+campbell-ca-pd,san-bernardino-county-ca-fd,San Bernardino County CA FD,CA,other
+campbell-ca-pd,san-bernardino-county-ca-human-services-law-enforcement,San Bernardino County CA Human Services [Law Enforcement],CA,other
+campbell-ca-pd,san-bernardino-county-ca-sd,San Bernardino County CA SD,CA,other
+campbell-ca-pd,san-bruno-ca-pd,San Bruno CA PD,CA,pd
+campbell-ca-pd,san-diego-ca-pd,San Diego CA PD,CA,pd
+campbell-ca-pd,san-diego-county-ca-so,San Diego County CA SO,CA,so
+campbell-ca-pd,san-diego-county-district-attorney,San Diego County District Attorney,,other
+campbell-ca-pd,san-diego-harbor-ca-pd,San Diego Harbor CA PD,CA,pd
+campbell-ca-pd,san-fernando-ca-pd,San Fernando CA PD,CA,pd
+campbell-ca-pd,san-francisco-ca-pd,San Francisco CA PD,CA,pd
+campbell-ca-pd,san-francisco-district-attorney-ca,San Francisco District Attorney CA,CA,other
+campbell-ca-pd,san-gabriel-ca-pd,San Gabriel CA PD,CA,pd
+campbell-ca-pd,san-joaquin-ca-da,San Joaquin CA DA,CA,other
+campbell-ca-pd,san-joaquin-county-ca-so,San Joaquin County CA SO,CA,so
+campbell-ca-pd,san-joaquin-delta-college-ca-pd,San Joaquin Delta College PD (CA),CA,pd
+campbell-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+campbell-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+campbell-ca-pd,san-jose-state-university-ca,San Jose State University CA,CA,school
+campbell-ca-pd,san-leandro-ca-pd,San Leandro CA PD,CA,pd
+campbell-ca-pd,san-luis-obispo-ca-pd,San Luis Obispo CA PD,CA,pd
+campbell-ca-pd,san-luis-obispo-county-ca-so,San Luis Obispo County (CA) Sheriff,CA,so
+campbell-ca-pd,san-mateo-ca-pd,San Mateo CA PD,CA,pd
+campbell-ca-pd,san-mateo-county-ca-so,San Mateo County CA SO,CA,so
+campbell-ca-pd,san-pablo-ca-pd,San Pablo CA PD,CA,pd
+campbell-ca-pd,san-pasqual-ca-pd,San Pasqual CA PD,CA,pd
+campbell-ca-pd,san-rafael-ca-pd,San Rafael CA PD,CA,pd
+campbell-ca-pd,san-ramon-ca-pd,San Ramon CA PD,CA,pd
+campbell-ca-pd,sand-city-ca-pd,Sand City CA PD,CA,pd
+campbell-ca-pd,sanger-ca-pd,Sanger CA PD,CA,pd
+campbell-ca-pd,santa-ana-ca-pd,Santa Ana CA PD,CA,pd
+campbell-ca-pd,santa-barbara-county-ca-so,Santa Barbara County CA SO,CA,so
+campbell-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+campbell-ca-pd,santa-clara-county-ca-so,Santa Clara County CA SO,CA,so
+campbell-ca-pd,santa-clara-da-ca,Santa Clara DA CA,CA,other
+campbell-ca-pd,santa-monica-ca-pd,Santa Monica CA PD,CA,pd
+campbell-ca-pd,santa-rosa-ca-pd,Santa Rosa CA PD,CA,pd
+campbell-ca-pd,sausalito-ca-pd,Sausalito CA PD,CA,pd
+campbell-ca-pd,seal-beach-ca-pd,Seal Beach CA PD,CA,pd
+campbell-ca-pd,seaside-ca-pd,Seaside CA PD,CA,pd
+campbell-ca-pd,selma-ca-pd,Selma CA PD,CA,pd
+campbell-ca-pd,sequoias-community-college-district-ca-pd,Sequoias Community College District CA PD,CA,school
+campbell-ca-pd,shasta-county-ca-so,Shasta County CA SO,CA,so
+campbell-ca-pd,simi-valley-ca-pd,Simi Valley CA PD,CA,pd
+campbell-ca-pd,solano-county-ca-so,Solano County CA SO,CA,so
+campbell-ca-pd,solano-county-da-ca,Solano County DA CA,CA,other
+campbell-ca-pd,soledad-ca-pd,Soledad CA PD,CA,pd
+campbell-ca-pd,sonoma-county-ca-so,Sonoma County CA SO,CA,so
+campbell-ca-pd,south-pasadena-ca-pd,South Pasadena CA PD,CA,pd
+campbell-ca-pd,stallion-springs-ca-pd,Stallion Springs CA PD,CA,pd
+campbell-ca-pd,stanford-university-ca-pd,Stanford University CA PD,CA,school
+campbell-ca-pd,stockton-ca-pd,Stockton CA PD,CA,pd
+campbell-ca-pd,suisun-city-ca-pd,Suisun City CA PD,CA,pd
+campbell-ca-pd,sunnyvale-ca-pd,Sunnyvale CA PD,CA,pd
+campbell-ca-pd,sutter-county-ca-so,Sutter County CA SO,CA,so
+campbell-ca-pd,taft-ca-pd,Taft CA PD,CA,pd
+campbell-ca-pd,tehachapi-ca-pd,Tehachapi CA PD,CA,pd
+campbell-ca-pd,tehama-county-ca-so,Tehama County CA SO,CA,so
+campbell-ca-pd,tiburon-ca-pd,Tiburon CA PD,CA,pd
+campbell-ca-pd,tracy-ca-pd,Tracy CA PD,CA,pd
+campbell-ca-pd,trinity-county-ca-so,Trinity County SO CA,CA,so
+campbell-ca-pd,truckee-ca-pd,Truckee CA PD,CA,pd
+campbell-ca-pd,tulare-ca-pd,Tulare CA PD,CA,pd
+campbell-ca-pd,tulare-county-ca-so,Tulare County CA SO,CA,so
+campbell-ca-pd,turlock-ca-pd,Turlock CA PD,CA,pd
+campbell-ca-pd,tustin-ca-pd,Tustin CA PD,CA,pd
+campbell-ca-pd,ukiah-ca-pd,Ukiah CA PD,CA,pd
+campbell-ca-pd,union-city-ca-pd,Union City CA PD,CA,pd
+campbell-ca-pd,university-of-ca-santa-barbara-ca-pd,University of CA - Santa Barbara CA PD,CA,school
+campbell-ca-pd,university-of-california,University of California,,school
+campbell-ca-pd,upland-ca-pd,Upland CA PD,CA,pd
+campbell-ca-pd,vacaville-ca-pd,Vacaville CA PD,CA,pd
+campbell-ca-pd,vallejo-ca-pd,Vallejo CA PD,CA,pd
+campbell-ca-pd,ventura-ca-pd,Ventura CA PD,CA,pd
+campbell-ca-pd,ventura-county-ca-so,Ventura County CA SO,CA,so
+campbell-ca-pd,ventura-county-district-attorneys-office-ca,Ventura County District Attorney's Office CA,CA,other
+campbell-ca-pd,vernon-ca-pd,Vernon CA PD,CA,pd
+campbell-ca-pd,visalia-ca-pd,Visalia CA PD,CA,pd
+campbell-ca-pd,walnut-creek-ca-pd,Walnut Creek CA PD,CA,pd
+campbell-ca-pd,watsonville-ca-pd,Watsonville CA PD,CA,pd
+campbell-ca-pd,west-covina-ca-pd,West Covina CA PD,CA,pd
+campbell-ca-pd,west-sacramento-ca-pd,West Sacramento CA PD,CA,pd
+campbell-ca-pd,west-valley-mission-college-dist-campus-ca,West Valley Mission College Dist Campus (CA),CA,other
+campbell-ca-pd,westminster-ca-pd,Westminster CA PD,CA,pd
+campbell-ca-pd,wheatland-ca-pd,Wheatland CA PD,CA,pd
+campbell-ca-pd,whittier-ca-pd,Whittier CA PD,CA,pd
+campbell-ca-pd,williams-ca-pd,Williams CA PD,CA,pd
+campbell-ca-pd,willits-ca-pd,Willits CA PD,CA,pd
+campbell-ca-pd,winters-ca-pd,Winters CA PD,CA,pd
+campbell-ca-pd,woodlake-ca-pd,Woodlake CA PD,CA,pd
+campbell-ca-pd,woodland-ca-pd,Woodland CA PD,CA,pd
+campbell-ca-pd,yolo-county-ca-so,Yolo County CA SO,CA,so
+campbell-ca-pd,yreka-ca-pd,Yreka CA PD,CA,pd
+campbell-ca-pd,yuba-city-ca-pd,Yuba City CA PD,CA,pd
+campbell-ca-pd,yuba-county-ca-so,Yuba County CA SO,CA,so
+gilroy-ca-pd,alameda-ca-pd,Alameda CA PD,CA,pd
+gilroy-ca-pd,alameda-county-ca-so,Alameda County CA SO,CA,so
+gilroy-ca-pd,alhambra-ca-pd,Alhambra CA PD,CA,pd
+gilroy-ca-pd,amador-county-ca-so,Amador County CA Sheriff's Office,CA,so
+gilroy-ca-pd,anaheim-ca-pd,Anaheim CA PD,CA,pd
+gilroy-ca-pd,anderson-ca-pd,Anderson CA PD,CA,pd
+gilroy-ca-pd,angels-camp-ca-pd,Angels Camp CA PD,CA,pd
+gilroy-ca-pd,antioch-ca-pd,Antioch CA PD,CA,pd
+gilroy-ca-pd,arcadia-ca-pd,Arcadia CA PD,CA,pd
+gilroy-ca-pd,arvin-ca-pd,Arvin CA PD,CA,pd
+gilroy-ca-pd,atherton-ca-pd,Atherton CA PD,CA,pd
+gilroy-ca-pd,atwater-ca-pd,Atwater CA PD,CA,pd
+gilroy-ca-pd,auburn-ca-pd,Auburn CA PD,CA,pd
+gilroy-ca-pd,avenal-ca-pd,Avenal CA PD,CA,pd
+gilroy-ca-pd,azusa-ca-pd,Azusa CA PD,CA,pd
+gilroy-ca-pd,bakersfield-ca-pd,Bakersfield CA PD,CA,pd
+gilroy-ca-pd,baldwin-park-ca-pd,Baldwin Park CA PD,CA,pd
+gilroy-ca-pd,barstow-ca-pd,Barstow CA PD,CA,pd
+gilroy-ca-pd,bear-valley-springs-ca-pd,Bear Valley Springs CA PD,CA,pd
+gilroy-ca-pd,beaumont-ca-pd,Beaumont CA PD,CA,pd
+gilroy-ca-pd,bell-ca-pd,Bell CA PD,CA,pd
+gilroy-ca-pd,bell-gardens-ca-pd,Bell Gardens CA PD,CA,pd
+gilroy-ca-pd,belmont-ca-pd,Belmont CA PD,CA,pd
+gilroy-ca-pd,belvedere-ca-pd,Belvedere CA PD,CA,pd
+gilroy-ca-pd,benicia-ca-pd,Benicia CA PD,CA,pd
+gilroy-ca-pd,berkeley-ca-pd,Berkeley CA PD,CA,pd
+gilroy-ca-pd,beverly-hills-ca-pd,Beverly Hills CA PD,CA,pd
+gilroy-ca-pd,blue-lake-rancheria-tribal-pd,Blue Lake Rancheria Tribal PD,,pd
+gilroy-ca-pd,blythe-ca-pd,Blythe CA PD,CA,pd
+gilroy-ca-pd,brawley-ca-pd,Brawley CA PD,CA,pd
+gilroy-ca-pd,brentwood-ca-pd,Brentwood CA PD,CA,pd
+gilroy-ca-pd,brisbane-ca-pd,Brisbane CA PD,CA,pd
+gilroy-ca-pd,buena-park-ca-pd,Buena Park CA PD,CA,pd
+gilroy-ca-pd,burbank-airport-ca-pd,Burbank Airport CA PD,CA,pd
+gilroy-ca-pd,burbank-ca-pd,Burbank CA PD,CA,pd
+gilroy-ca-pd,burlingame-ca-pd,Burlingame CA PD,CA,pd
+gilroy-ca-pd,cal-fire,Cal Fire,,other
+gilroy-ca-pd,calexico-ca-pd,Calexico CA PD,CA,pd
+gilroy-ca-pd,california-department-of-corrections,California Department of Corrections,CA,other
+gilroy-ca-pd,california-department-of-fish-wildlife-ca,California Department of Fish & Wildlife (CA),CA,other
+gilroy-ca-pd,california-highway-patrol,California Highway Patrol,CA,other
+gilroy-ca-pd,california-state-parks,California State Parks,CA,other
+gilroy-ca-pd,california-state-university-long-beach-campus-pd,California State University Long Beach Campus PD,,pd
+gilroy-ca-pd,calistoga-ca-pd,Calistoga CA PD,CA,pd
+gilroy-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+gilroy-ca-pd,capitola-ca-pd,Capitola CA PD,CA,pd
+gilroy-ca-pd,carmel-ca-pd,Carmel CA PD,CA,pd
+gilroy-ca-pd,cathedral-city-ca-pd,Cathedral City CA PD,CA,pd
+gilroy-ca-pd,cerritos-college-ca-pd,Cerritos College CA PD,CA,school
+gilroy-ca-pd,chaffey-college-ca-pd,Chaffey College PD (CA),CA,pd
+gilroy-ca-pd,chino-ca-pd,Chino CA PD,CA,pd
+gilroy-ca-pd,chula-vista-ca-pd,Chula Vista CA PD,CA,pd
+gilroy-ca-pd,citrus-heights-ca-pd,Citrus Heights CA PD,CA,pd
+gilroy-ca-pd,city-of-lemoore-ca,City of Lemoore CA,CA,other
+gilroy-ca-pd,city-of-newman-ca-pd,City of Newman CA PD,CA,pd
+gilroy-ca-pd,city-of-riverside-ca-pd,City of Riverside CA PD,CA,pd
+gilroy-ca-pd,city-of-san-dimas-ca-lasd,City of San Dimas CA (LASD),CA,other
+gilroy-ca-pd,city-of-santa-clarita-ca-lasd,City of Santa Clarita CA (LASD),CA,other
+gilroy-ca-pd,city-of-west-hollywood-ca-lasd,City of West Hollywood CA (LASD),CA,other
+gilroy-ca-pd,claremont-ca-pd,Claremont CA PD,CA,pd
+gilroy-ca-pd,clayton-ca-pd,Clayton CA PD,CA,pd
+gilroy-ca-pd,clearlake-ca-pd,Clearlake CA PD,CA,pd
+gilroy-ca-pd,cloverdale-ca-pd,Cloverdale CA PD,CA,pd
+gilroy-ca-pd,colma-ca-pd,Colma CA PD,CA,pd
+gilroy-ca-pd,colton-ca-pd,Colton CA PD,CA,pd
+gilroy-ca-pd,colusa-ca-pd,Colusa CA PD,CA,pd
+gilroy-ca-pd,concord-ca-pd,Concord CA PD,CA,pd
+gilroy-ca-pd,contra-costa-county-ca-so,Contra Costa County CA SO,CA,so
+gilroy-ca-pd,corcoran-ca-pd,Corcoran CA PD,CA,pd
+gilroy-ca-pd,corona-ca-pd,Corona CA PD,CA,pd
+gilroy-ca-pd,coronado-ca-pd,Coronado CA PD,CA,pd
+gilroy-ca-pd,costa-mesa-ca-pd,Costa Mesa CA PD,CA,pd
+gilroy-ca-pd,cotati-ca-pd,Cotati CA PD,CA,pd
+gilroy-ca-pd,covina-ca-pd,Covina CA PD,CA,pd
+gilroy-ca-pd,culver-city-ca-pd,Culver City CA PD,CA,pd
+gilroy-ca-pd,cypress-ca-pd,Cypress CA PD,CA,pd
+gilroy-ca-pd,danville-ca-pd,Danville CA PD,CA,pd
+gilroy-ca-pd,del-norte-county-ca-so,Del Norte County CA SO,CA,so
+gilroy-ca-pd,delano-ca-pd,Delano CA PD,CA,pd
+gilroy-ca-pd,desert-hot-springs-ca-pd,Desert Hot Springs CA PD,CA,pd
+gilroy-ca-pd,dinuba-ca-pd,Dinuba CA PD,CA,pd
+gilroy-ca-pd,dixon-ca-pd,Dixon CA PD,CA,pd
+gilroy-ca-pd,downey-ca-pd,Downey PD CA,CA,pd
+gilroy-ca-pd,dublin-ca-pd,Dublin CA PD,CA,pd
+gilroy-ca-pd,east-bay-parks-ca-pd,East Bay Parks CA PD,CA,pd
+gilroy-ca-pd,east-palo-alto-ca-pd,East Palo Alto CA PD,CA,pd
+gilroy-ca-pd,el-cajon-ca-pd,El Cajon CA PD,CA,pd
+gilroy-ca-pd,el-centro-ca-pd,El Centro CA PD,CA,pd
+gilroy-ca-pd,el-dorado-county-ca-so,El Dorado County CA SO,CA,so
+gilroy-ca-pd,el-monte-ca-pd,El Monte CA PD,CA,pd
+gilroy-ca-pd,el-segundo-ca-pd,El Segundo CA PD,CA,pd
+gilroy-ca-pd,elk-grove-ca-pd,Elk Grove CA PD,CA,pd
+gilroy-ca-pd,emeryville-ca-pd,Emeryville CA PD,CA,pd
+gilroy-ca-pd,escalon-ca-pd,Escalon CA PD,CA,pd
+gilroy-ca-pd,escondido-ca-pd,Escondido CA PD,CA,pd
+gilroy-ca-pd,fairfield-ca-pd,Fairfield CA PD,CA,pd
+gilroy-ca-pd,folsom-ca-pd,Folsom CA PD,CA,pd
+gilroy-ca-pd,fontana-ca-pd,Fontana CA PD,CA,pd
+gilroy-ca-pd,foothill-deanza-ca-pd,Foothill-DeAnza CA PD,CA,pd
+gilroy-ca-pd,fort-bragg-ca-pd,Fort Bragg CA PD,CA,pd
+gilroy-ca-pd,foster-city-ca-pd,Foster City CA PD,CA,pd
+gilroy-ca-pd,fountain-valley-ca-pd,Fountain Valley CA PD,CA,pd
+gilroy-ca-pd,fowler-ca-pd,Fowler CA PD,CA,pd
+gilroy-ca-pd,fremont-ca-pd,Fremont CA PD,CA,pd
+gilroy-ca-pd,fresno-ca-pd,Fresno CA PD,CA,pd
+gilroy-ca-pd,fullerton-ca-pd,Fullerton CA PD,CA,pd
+gilroy-ca-pd,galt-ca-pd,Galt CA PD,CA,pd
+gilroy-ca-pd,garden-grove-ca-pd,Garden Grove CA PD,CA,pd
+gilroy-ca-pd,glendora-ca-pd,Glendora (CA) PD,CA,pd
+gilroy-ca-pd,greenfield-ca-pd,Greenfield CA PD,CA,pd
+gilroy-ca-pd,grover-beach-ca-pd,Grover Beach CA PD,CA,pd
+gilroy-ca-pd,gustine-ca-pd,Gustine PD CA,CA,pd
+gilroy-ca-pd,hanford-ca-pd,Hanford CA PD,CA,pd
+gilroy-ca-pd,hayward-ca-pd,Hayward CA PD,CA,pd
+gilroy-ca-pd,healdsburg-ca-pd,Healdsburg CA PD,CA,pd
+gilroy-ca-pd,hemet-ca-pd,Hemet CA PD,CA,pd
+gilroy-ca-pd,hercules-ca-pd,Hercules CA PD,CA,pd
+gilroy-ca-pd,hermosa-beach-ca-pd,Hermosa Beach PD CA,CA,pd
+gilroy-ca-pd,hillsborough-ca-pd,Hillsborough CA PD,CA,pd
+gilroy-ca-pd,hollister-ca-pd,Hollister CA PD,CA,pd
+gilroy-ca-pd,humboldt-county-ca-so,Humboldt County CA SO,CA,so
+gilroy-ca-pd,huntington-beach-ca-pd,Huntington Beach CA PD,CA,pd
+gilroy-ca-pd,imperial-city-ca-pd,Imperial City CA PD,CA,pd
+gilroy-ca-pd,imperial-county-ca-so,Imperial County CA SO,CA,so
+gilroy-ca-pd,indio-ca-pd,Indio CA PD,CA,pd
+gilroy-ca-pd,irvine-ca-pd,Irvine CA PD,CA,pd
+gilroy-ca-pd,irwindale-ca-pd,Irwindale CA PD,CA,pd
+gilroy-ca-pd,kerman-ca-pd,Kerman CA PD,CA,pd
+gilroy-ca-pd,kern-county-ca-so,Kern County CA SO,CA,so
+gilroy-ca-pd,kern-county-fire-department-ca-arson-investigation-unit,Kern County Fire Department CA - Arson Investigation Unit,CA,other
+gilroy-ca-pd,kings-county-ca-das-office,Kings County CA DAs Office,CA,other
+gilroy-ca-pd,kings-county-ca-so,Kings County CA SO,CA,so
+gilroy-ca-pd,kingsburg-ca-pd,Kingsburg CA PD,CA,pd
+gilroy-ca-pd,la-canada-flintridge-ca-lasd,La Canada Flintridge CA (LASD),CA,other
+gilroy-ca-pd,la-habra-ca-pd,La Habra CA PD,CA,pd
+gilroy-ca-pd,la-mesa-ca-pd,La Mesa CA PD,CA,pd
+gilroy-ca-pd,la-verne-ca-pd,La Verne CA PD,CA,pd
+gilroy-ca-pd,laguna-beach-ca-pd,Laguna Beach CA PD,CA,pd
+gilroy-ca-pd,lake-county-ca-so,Lake County CA SO,CA,so
+gilroy-ca-pd,lakeport-ca-pd,Lakeport CA PD,CA,pd
+gilroy-ca-pd,lancaster-ca-pd,Lancaster CA PD,CA,pd
+gilroy-ca-pd,lathrop-ca-pd,Lathrop CA PD,CA,pd
+gilroy-ca-pd,lincoln-ca-pd,Lincoln CA PD,CA,pd
+gilroy-ca-pd,livermore-ca-pd,Livermore CA PD,CA,pd
+gilroy-ca-pd,livingston-ca-pd,Livingston CA PD,CA,pd
+gilroy-ca-pd,lodi-ca-pd,Lodi CA PD,CA,pd
+gilroy-ca-pd,lompoc-ca-pd,Lompoc CA PD,CA,pd
+gilroy-ca-pd,los-alamitos-ca-pd,Los Alamitos PD CA,CA,pd
+gilroy-ca-pd,los-altos-ca-pd,Los Altos CA PD,CA,pd
+gilroy-ca-pd,los-angeles-ca-pd,Los Angeles CA PD,CA,pd
+gilroy-ca-pd,los-angeles-county-ca-sd,Los Angeles County CA SD,CA,other
+gilroy-ca-pd,los-angeles-port-police-ca,Los Angeles Port Police CA,CA,other
+gilroy-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+gilroy-ca-pd,madera-ca-pd,Madera CA PD,CA,pd
+gilroy-ca-pd,madera-county-ca-so,Madera County SO CA,CA,so
+gilroy-ca-pd,manteca-ca-pd,Manteca CA PD,CA,pd
+gilroy-ca-pd,marin-county-ca-da,Marin County CA DA,CA,other
+gilroy-ca-pd,marin-county-ca-so,Marin County CA SO,CA,so
+gilroy-ca-pd,marina-ca-pd,Marina CA PD,CA,pd
+gilroy-ca-pd,mcfarland-ca-pd,McFarland CA PD,CA,pd
+gilroy-ca-pd,mendocino-county-ca-so,Mendocino County CA SO,CA,so
+gilroy-ca-pd,mendota-ca-pd,Mendota CA PD,CA,pd
+gilroy-ca-pd,menifee-ca-pd,Menifee CA PD,CA,pd
+gilroy-ca-pd,menlo-park-ca-pd,Menlo Park CA PD,CA,pd
+gilroy-ca-pd,merced-county-ca-so,Merced County CA SO,CA,so
+gilroy-ca-pd,mill-valley-ca-pd,Mill Valley CA PD,CA,pd
+gilroy-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+gilroy-ca-pd,modoc-county-ca-so,Modoc County CA SO,CA,so
+gilroy-ca-pd,montclair-ca-pd,Montclair CA PD,CA,pd
+gilroy-ca-pd,monterey-ca-pd,Monterey CA PD,CA,pd
+gilroy-ca-pd,monterey-county-district-attorneys-office,Monterey County District Attorney's Office,,other
+gilroy-ca-pd,monterey-park-ca-pd,Monterey Park CA PD,CA,pd
+gilroy-ca-pd,moraga-ca-pd,Moraga CA PD,CA,pd
+gilroy-ca-pd,morgan-hill-ca-pd,Morgan Hill CA PD,CA,pd
+gilroy-ca-pd,murrieta-ca-pd,Murrieta CA PD,CA,pd
+gilroy-ca-pd,napa-ca-pd,Napa CA PD,CA,pd
+gilroy-ca-pd,napa-county-ca-so,Napa County CA SO,CA,so
+gilroy-ca-pd,national-city-ca-pd,National City CA PD,CA,pd
+gilroy-ca-pd,ncric,NCRIC,,other
+gilroy-ca-pd,nevada-city-ca-pd,Nevada City CA PD,CA,pd
+gilroy-ca-pd,nevada-county-ca-so,Nevada County CA SO,CA,so
+gilroy-ca-pd,newark-ca-pd,Newark CA PD,CA,pd
+gilroy-ca-pd,newport-beach-ca-pd,Newport Beach CA PD,CA,pd
+gilroy-ca-pd,novato-ca-pd,Novato CA PD,CA,pd
+gilroy-ca-pd,oakland-ca-pd,Oakland CA PD,CA,pd
+gilroy-ca-pd,oakley-ca-pd,Oakley CA PD,CA,pd
+gilroy-ca-pd,ontario-ca-pd,Ontario CA PD,CA,pd
+gilroy-ca-pd,orange-ca-pd,Orange CA PD,CA,pd
+gilroy-ca-pd,orange-county-ca-da-office,Orange County (CA) DA Office,CA,other
+gilroy-ca-pd,orange-county-ca-so,Orange County SO CA,CA,so
+gilroy-ca-pd,orange-county-fire-authority-ca,Orange County Fire Authority (CA),CA,other
+gilroy-ca-pd,oroville-ca-pd,Oroville CA PD,CA,pd
+gilroy-ca-pd,pacific-grove-ca-pd,Pacific Grove CA PD,CA,pd
+gilroy-ca-pd,pacifica-ca-pd,Pacifica CA PD,CA,pd
+gilroy-ca-pd,palm-springs-ca-pd,Palm Springs CA PD,CA,pd
+gilroy-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+gilroy-ca-pd,pasadena-ca-pd,Pasadena CA PD,CA,pd
+gilroy-ca-pd,petaluma-ca-pd,Petaluma CA PD,CA,pd
+gilroy-ca-pd,piedmont-ca-pd,Piedmont CA PD,CA,pd
+gilroy-ca-pd,placentia-ca-pd,Placentia CA PD,CA,pd
+gilroy-ca-pd,placer-county-ca-da-office,Placer County CA DA Office,CA,other
+gilroy-ca-pd,placer-county-ca-so,Placer County CA SO,CA,so
+gilroy-ca-pd,pleasant-hill-ca-pd,Pleasant Hill CA PD,CA,pd
+gilroy-ca-pd,pleasanton-ca-pd,Pleasanton CA PD,CA,pd
+gilroy-ca-pd,port-hueneme-ca-pd,Port Hueneme CA PD,CA,pd
+gilroy-ca-pd,port-of-stockton-ca-pd,Port of Stockton CA PD,CA,pd
+gilroy-ca-pd,porterville-ca-pd,Porterville CA PD,CA,pd
+gilroy-ca-pd,redding-ca-pd,Redding PD - CA,CA,pd
+gilroy-ca-pd,redondo-beach-ca-pd,Redondo Beach CA PD,CA,pd
+gilroy-ca-pd,redwood-city-ca-pd,Redwood City CA PD,CA,pd
+gilroy-ca-pd,reedley-ca-pd,Reedley CA PD,CA,pd
+gilroy-ca-pd,rialto-ca-pd,Rialto PD CA,CA,pd
+gilroy-ca-pd,richmond-ca-pd,Richmond CA PD,CA,pd
+gilroy-ca-pd,ridgecrest-ca-pd,Ridgecrest CA PD,CA,pd
+gilroy-ca-pd,rio-hondo-college-ca-pd,Rio Hondo College PD CA,CA,pd
+gilroy-ca-pd,rio-vista-ca-pd,Rio Vista CA PD,CA,pd
+gilroy-ca-pd,riv-co-arson-tf-ca-pd,RIV CO ARSON TF CA PD,CA,pd
+gilroy-ca-pd,riverside-county-ca-district-attorney,Riverside County CA District Attorney,CA,other
+gilroy-ca-pd,riverside-county-ca-so,Riverside County CA SO,CA,so
+gilroy-ca-pd,rocklin-ca-pd,Rocklin CA PD,CA,pd
+gilroy-ca-pd,rohnert-park-department-of-public-safety-ca,Rohnert Park Department of Public Safety (CA),CA,other
+gilroy-ca-pd,sacramento-ca-da,Sacramento CA DA,CA,other
+gilroy-ca-pd,sacramento-county-parks-department-ca,Sacramento County Parks Department CA,CA,other
+gilroy-ca-pd,salinas-ca-pd,Salinas CA PD,CA,pd
+gilroy-ca-pd,san-benito-county-ca-so,San Benito County SO CA,CA,so
+gilroy-ca-pd,san-bernardino-ca-pd,San Bernardino CA PD,CA,pd
+gilroy-ca-pd,san-bernardino-community-college-ca-pd,San Bernardino Community College CA PD,CA,school
+gilroy-ca-pd,san-bernardino-county-ca-fd,San Bernardino County CA FD,CA,other
+gilroy-ca-pd,san-bernardino-county-ca-human-services-law-enforcement,San Bernardino County CA Human Services [Law Enforcement],CA,other
+gilroy-ca-pd,san-bernardino-county-ca-sd,San Bernardino County CA SD,CA,other
+gilroy-ca-pd,san-bruno-ca-pd,San Bruno CA PD,CA,pd
+gilroy-ca-pd,san-diego-ca-pd,San Diego CA PD,CA,pd
+gilroy-ca-pd,san-diego-county-ca-so,San Diego County CA SO,CA,so
+gilroy-ca-pd,san-diego-county-district-attorney,San Diego County District Attorney,,other
+gilroy-ca-pd,san-diego-harbor-ca-pd,San Diego Harbor CA PD,CA,pd
+gilroy-ca-pd,san-fernando-ca-pd,San Fernando CA PD,CA,pd
+gilroy-ca-pd,san-francisco-ca-pd,San Francisco CA PD,CA,pd
+gilroy-ca-pd,san-francisco-district-attorney-ca,San Francisco District Attorney CA,CA,other
+gilroy-ca-pd,san-gabriel-ca-pd,San Gabriel CA PD,CA,pd
+gilroy-ca-pd,san-joaquin-ca-da,San Joaquin CA DA,CA,other
+gilroy-ca-pd,san-joaquin-county-ca-so,San Joaquin County CA SO,CA,so
+gilroy-ca-pd,san-joaquin-delta-college-ca-pd,San Joaquin Delta College PD (CA),CA,pd
+gilroy-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+gilroy-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+gilroy-ca-pd,san-jose-state-university-ca,San Jose State University CA,CA,school
+gilroy-ca-pd,san-leandro-ca-pd,San Leandro CA PD,CA,pd
+gilroy-ca-pd,san-luis-obispo-ca-pd,San Luis Obispo CA PD,CA,pd
+gilroy-ca-pd,san-luis-obispo-county-ca-so,San Luis Obispo County (CA) Sheriff,CA,so
+gilroy-ca-pd,san-mateo-ca-pd,San Mateo CA PD,CA,pd
+gilroy-ca-pd,san-mateo-county-ca-so,San Mateo County CA SO,CA,so
+gilroy-ca-pd,san-pablo-ca-pd,San Pablo CA PD,CA,pd
+gilroy-ca-pd,san-pasqual-ca-pd,San Pasqual CA PD,CA,pd
+gilroy-ca-pd,san-rafael-ca-pd,San Rafael CA PD,CA,pd
+gilroy-ca-pd,san-ramon-ca-pd,San Ramon CA PD,CA,pd
+gilroy-ca-pd,sand-city-ca-pd,Sand City CA PD,CA,pd
+gilroy-ca-pd,sanger-ca-pd,Sanger CA PD,CA,pd
+gilroy-ca-pd,santa-ana-ca-pd,Santa Ana CA PD,CA,pd
+gilroy-ca-pd,santa-barbara-county-ca-so,Santa Barbara County CA SO,CA,so
+gilroy-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+gilroy-ca-pd,santa-clara-county-ca-so,Santa Clara County CA SO,CA,so
+gilroy-ca-pd,santa-clara-da-ca,Santa Clara DA CA,CA,other
+gilroy-ca-pd,santa-maria-ca-pd,Santa Maria CA PD,CA,pd
+gilroy-ca-pd,santa-monica-ca-pd,Santa Monica CA PD,CA,pd
+gilroy-ca-pd,santa-rosa-ca-pd,Santa Rosa CA PD,CA,pd
+gilroy-ca-pd,sausalito-ca-pd,Sausalito CA PD,CA,pd
+gilroy-ca-pd,seal-beach-ca-pd,Seal Beach CA PD,CA,pd
+gilroy-ca-pd,seaside-ca-pd,Seaside CA PD,CA,pd
+gilroy-ca-pd,selma-ca-pd,Selma CA PD,CA,pd
+gilroy-ca-pd,sequoias-community-college-district-ca-pd,Sequoias Community College District CA PD,CA,school
+gilroy-ca-pd,shasta-county-ca-so,Shasta County CA SO,CA,so
+gilroy-ca-pd,simi-valley-ca-pd,Simi Valley CA PD,CA,pd
+gilroy-ca-pd,solano-county-ca-so,Solano County CA SO,CA,so
+gilroy-ca-pd,solano-county-da-ca,Solano County DA CA,CA,other
+gilroy-ca-pd,soledad-ca-pd,Soledad CA PD,CA,pd
+gilroy-ca-pd,sonoma-county-ca-so,Sonoma County CA SO,CA,so
+gilroy-ca-pd,south-pasadena-ca-pd,South Pasadena CA PD,CA,pd
+gilroy-ca-pd,south-san-francisco-ca-pd,South San Francisco CA PD,CA,pd
+gilroy-ca-pd,stallion-springs-ca-pd,Stallion Springs CA PD,CA,pd
+gilroy-ca-pd,stanford-university-ca-pd,Stanford University CA PD,CA,school
+gilroy-ca-pd,stockton-ca-pd,Stockton CA PD,CA,pd
+gilroy-ca-pd,suisun-city-ca-pd,Suisun City CA PD,CA,pd
+gilroy-ca-pd,sunnyvale-ca-pd,Sunnyvale CA PD,CA,pd
+gilroy-ca-pd,sutter-county-ca-so,Sutter County CA SO,CA,so
+gilroy-ca-pd,taft-ca-pd,Taft CA PD,CA,pd
+gilroy-ca-pd,tehachapi-ca-pd,Tehachapi CA PD,CA,pd
+gilroy-ca-pd,tehama-county-ca-so,Tehama County CA SO,CA,so
+gilroy-ca-pd,tiburon-ca-pd,Tiburon CA PD,CA,pd
+gilroy-ca-pd,tracy-ca-pd,Tracy CA PD,CA,pd
+gilroy-ca-pd,trinity-county-ca-so,Trinity County SO CA,CA,so
+gilroy-ca-pd,truckee-ca-pd,Truckee CA PD,CA,pd
+gilroy-ca-pd,tulare-ca-pd,Tulare CA PD,CA,pd
+gilroy-ca-pd,tulare-county-ca-so,Tulare County CA SO,CA,so
+gilroy-ca-pd,turlock-ca-pd,Turlock CA PD,CA,pd
+gilroy-ca-pd,tustin-ca-pd,Tustin CA PD,CA,pd
+gilroy-ca-pd,ukiah-ca-pd,Ukiah CA PD,CA,pd
+gilroy-ca-pd,union-city-ca-pd,Union City CA PD,CA,pd
+gilroy-ca-pd,university-of-ca-santa-barbara-ca-pd,University of CA - Santa Barbara CA PD,CA,school
+gilroy-ca-pd,university-of-california,University of California,,school
+gilroy-ca-pd,upland-ca-pd,Upland CA PD,CA,pd
+gilroy-ca-pd,vacaville-ca-pd,Vacaville CA PD,CA,pd
+gilroy-ca-pd,vallejo-ca-pd,Vallejo CA PD,CA,pd
+gilroy-ca-pd,ventura-ca-pd,Ventura CA PD,CA,pd
+gilroy-ca-pd,ventura-county-ca-so,Ventura County CA SO,CA,so
+gilroy-ca-pd,ventura-county-district-attorneys-office-ca,Ventura County District Attorney's Office CA,CA,other
+gilroy-ca-pd,vernon-ca-pd,Vernon CA PD,CA,pd
+gilroy-ca-pd,visalia-ca-pd,Visalia CA PD,CA,pd
+gilroy-ca-pd,walnut-creek-ca-pd,Walnut Creek CA PD,CA,pd
+gilroy-ca-pd,watsonville-ca-pd,Watsonville CA PD,CA,pd
+gilroy-ca-pd,west-covina-ca-pd,West Covina CA PD,CA,pd
+gilroy-ca-pd,west-sacramento-ca-pd,West Sacramento CA PD,CA,pd
+gilroy-ca-pd,west-valley-mission-college-dist-campus-ca,West Valley Mission College Dist Campus (CA),CA,other
+gilroy-ca-pd,westminster-ca-pd,Westminster CA PD,CA,pd
+gilroy-ca-pd,wheatland-ca-pd,Wheatland CA PD,CA,pd
+gilroy-ca-pd,whittier-ca-pd,Whittier CA PD,CA,pd
+gilroy-ca-pd,williams-ca-pd,Williams CA PD,CA,pd
+gilroy-ca-pd,willits-ca-pd,Willits CA PD,CA,pd
+gilroy-ca-pd,winters-ca-pd,Winters CA PD,CA,pd
+gilroy-ca-pd,woodlake-ca-pd,Woodlake CA PD,CA,pd
+gilroy-ca-pd,woodland-ca-pd,Woodland CA PD,CA,pd
+gilroy-ca-pd,yolo-county-ca-so,Yolo County CA SO,CA,so
+gilroy-ca-pd,yreka-ca-pd,Yreka CA PD,CA,pd
+gilroy-ca-pd,yuba-city-ca-pd,Yuba City CA PD,CA,pd
+gilroy-ca-pd,yuba-county-ca-so,Yuba County CA SO,CA,so
+los-altos-ca-pd,alameda-county-ca-so,Alameda County CA SO,CA,so
+los-altos-ca-pd,belmont-ca-pd,Belmont CA PD,CA,pd
+los-altos-ca-pd,berkeley-ca-pd,Berkeley CA PD,CA,pd
+los-altos-ca-pd,burlingame-ca-pd,Burlingame CA PD,CA,pd
+los-altos-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+los-altos-ca-pd,capitola-ca-pd,Capitola CA PD,CA,pd
+los-altos-ca-pd,colma-ca-pd,Colma CA PD,CA,pd
+los-altos-ca-pd,daly-city-ca-pd,Daly City CA PD,CA,pd
+los-altos-ca-pd,dublin-ca-pd,Dublin CA PD,CA,pd
+los-altos-ca-pd,east-bay-parks-ca-pd,East Bay Parks CA PD,CA,pd
+los-altos-ca-pd,east-palo-alto-ca-pd,East Palo Alto CA PD,CA,pd
+los-altos-ca-pd,emeryville-ca-pd,Emeryville CA PD,CA,pd
+los-altos-ca-pd,foothill-deanza-ca-pd,Foothill-DeAnza CA PD,CA,pd
+los-altos-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+los-altos-ca-pd,hayward-ca-pd,Hayward CA PD,CA,pd
+los-altos-ca-pd,hillsborough-ca-pd,Hillsborough CA PD,CA,pd
+los-altos-ca-pd,livermore-ca-pd,Livermore CA PD,CA,pd
+los-altos-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+los-altos-ca-pd,menlo-park-ca-pd,Menlo Park CA PD,CA,pd
+los-altos-ca-pd,newark-ca-pd,Newark CA PD,CA,pd
+los-altos-ca-pd,pacifica-ca-pd,Pacifica CA PD,CA,pd
+los-altos-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+los-altos-ca-pd,pleasanton-ca-pd,Pleasanton CA PD,CA,pd
+los-altos-ca-pd,redwood-city-ca-pd,Redwood City CA PD,CA,pd
+los-altos-ca-pd,san-bruno-ca-pd,San Bruno CA PD,CA,pd
+los-altos-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+los-altos-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+los-altos-ca-pd,san-jose-state-university-ca,San Jose State University CA,CA,school
+los-altos-ca-pd,san-leandro-ca-pd,San Leandro CA PD,CA,pd
+los-altos-ca-pd,san-mateo-ca-pd,San Mateo CA PD,CA,pd
+los-altos-ca-pd,san-mateo-county-ca-so,San Mateo County CA SO,CA,so
+los-altos-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+los-altos-ca-pd,stanford-university-ca-pd,Stanford University CA PD,CA,school
+los-altos-ca-pd,sunnyvale-ca-pd,Sunnyvale CA PD,CA,pd
+los-altos-ca-pd,union-city-ca-pd,Union City CA PD,CA,pd
+los-altos-ca-pd,university-of-california,University of California,,school
+los-altos-ca-pd,watsonville-ca-pd,Watsonville CA PD,CA,pd
+los-gatos-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+los-gatos-ca-pd,foothill-deanza-ca-pd,Foothill-DeAnza CA PD,CA,pd
+los-gatos-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+los-gatos-ca-pd,los-altos-ca-pd,Los Altos CA PD,CA,pd
+los-gatos-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+los-gatos-ca-pd,morgan-hill-ca-pd,Morgan Hill CA PD,CA,pd
+los-gatos-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+los-gatos-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+los-gatos-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+los-gatos-ca-pd,san-jose-state-university-ca,San Jose State University CA,CA,school
+los-gatos-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+los-gatos-ca-pd,santa-clara-county-ca-so,Santa Clara County CA SO,CA,so
+los-gatos-ca-pd,santa-clara-da-ca,Santa Clara DA CA,CA,other
+los-gatos-ca-pd,stanford-university-ca-pd,Stanford University CA PD,CA,school
+los-gatos-ca-pd,sunnyvale-ca-pd,Sunnyvale CA PD,CA,pd
+los-gatos-ca-pd,west-valley-mission-college-dist-campus-ca,West Valley Mission College Dist Campus (CA),CA,other
+monte-sereno-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+monte-sereno-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+monte-sereno-ca-pd,los-altos-ca-pd,Los Altos CA PD,CA,pd
+monte-sereno-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+monte-sereno-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+monte-sereno-ca-pd,morgan-hill-ca-pd,Morgan Hill CA PD,CA,pd
+monte-sereno-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+monte-sereno-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+monte-sereno-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+monte-sereno-ca-pd,san-jose-state-university-ca,San Jose State University CA,CA,school
+monte-sereno-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+monte-sereno-ca-pd,santa-clara-da-ca,Santa Clara DA CA,CA,other
+monte-sereno-ca-pd,stanford-university-ca-pd,Stanford University CA PD,CA,school
+monte-sereno-ca-pd,sunnyvale-ca-pd,Sunnyvale CA PD,CA,pd
+monte-sereno-ca-pd,west-valley-mission-college-dist-campus-ca,West Valley Mission College Dist Campus (CA),CA,other
+morgan-hill-ca-pd,beverly-hills-ca-pd,Beverly Hills CA PD,CA,pd
+morgan-hill-ca-pd,california-department-of-fish-wildlife-ca,California Department of Fish & Wildlife (CA),CA,other
+morgan-hill-ca-pd,california-highway-patrol,California Highway Patrol,CA,other
+morgan-hill-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+morgan-hill-ca-pd,carmel-ca-pd,Carmel CA PD,CA,pd
+morgan-hill-ca-pd,east-bay-parks-ca-pd,East Bay Parks CA PD,CA,pd
+morgan-hill-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+morgan-hill-ca-pd,hayward-ca-pd,Hayward CA PD,CA,pd
+morgan-hill-ca-pd,hercules-ca-pd,Hercules CA PD,CA,pd
+morgan-hill-ca-pd,hermosa-beach-ca-pd,Hermosa Beach PD CA,CA,pd
+morgan-hill-ca-pd,hillsborough-ca-pd,Hillsborough CA PD,CA,pd
+morgan-hill-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+morgan-hill-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+morgan-hill-ca-pd,monterey-ca-pd,Monterey CA PD,CA,pd
+morgan-hill-ca-pd,monterey-county-district-attorneys-office,Monterey County District Attorney's Office,,other
+morgan-hill-ca-pd,newark-ca-pd,Newark CA PD,CA,pd
+morgan-hill-ca-pd,oakland-ca-pd,Oakland CA PD,CA,pd
+morgan-hill-ca-pd,pacific-grove-ca-pd,Pacific Grove CA PD,CA,pd
+morgan-hill-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+morgan-hill-ca-pd,piedmont-ca-pd,Piedmont CA PD,CA,pd
+morgan-hill-ca-pd,pleasant-hill-ca-pd,Pleasant Hill CA PD,CA,pd
+morgan-hill-ca-pd,pleasanton-ca-pd,Pleasanton CA PD,CA,pd
+morgan-hill-ca-pd,redwood-city-ca-pd,Redwood City CA PD,CA,pd
+morgan-hill-ca-pd,salinas-ca-pd,Salinas CA PD,CA,pd
+morgan-hill-ca-pd,san-benito-county-ca-so,San Benito County SO CA,CA,so
+morgan-hill-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+morgan-hill-ca-pd,san-mateo-ca-pd,San Mateo CA PD,CA,pd
+morgan-hill-ca-pd,san-mateo-county-ca-so,San Mateo County CA SO,CA,so
+morgan-hill-ca-pd,sand-city-ca-pd,Sand City CA PD,CA,pd
+morgan-hill-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+morgan-hill-ca-pd,santa-clara-county-ca-so,Santa Clara County CA SO,CA,so
+morgan-hill-ca-pd,santa-clara-da-ca,Santa Clara DA CA,CA,other
+morgan-hill-ca-pd,walnut-creek-ca-pd,Walnut Creek CA PD,CA,pd
+morgan-hill-ca-pd,watsonville-ca-pd,Watsonville CA PD,CA,pd
+morgan-hill-ca-pd,west-sacramento-ca-pd,West Sacramento CA PD,CA,pd
+palo-alto-ca-pd,alameda-county-ca-so,Alameda County CA SO,CA,so
+palo-alto-ca-pd,belmont-ca-pd,Belmont CA PD,CA,pd
+palo-alto-ca-pd,benicia-ca-pd,Benicia CA PD,CA,pd
+palo-alto-ca-pd,berkeley-ca-pd,Berkeley CA PD,CA,pd
+palo-alto-ca-pd,burlingame-ca-pd,Burlingame CA PD,CA,pd
+palo-alto-ca-pd,california-highway-patrol,California Highway Patrol,CA,other
+palo-alto-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+palo-alto-ca-pd,capitola-ca-pd,Capitola CA PD,CA,pd
+palo-alto-ca-pd,citrus-heights-ca-pd,Citrus Heights CA PD,CA,pd
+palo-alto-ca-pd,clayton-ca-pd,Clayton CA PD,CA,pd
+palo-alto-ca-pd,colma-ca-pd,Colma CA PD,CA,pd
+palo-alto-ca-pd,concord-ca-pd,Concord CA PD,CA,pd
+palo-alto-ca-pd,danville-ca-pd,Danville CA PD,CA,pd
+palo-alto-ca-pd,dublin-ca-pd,Dublin CA PD,CA,pd
+palo-alto-ca-pd,east-palo-alto-ca-pd,East Palo Alto CA PD,CA,pd
+palo-alto-ca-pd,fairfield-ca-pd,Fairfield CA PD,CA,pd
+palo-alto-ca-pd,folsom-ca-pd,Folsom CA PD,CA,pd
+palo-alto-ca-pd,foster-city-ca-pd,Foster City CA PD,CA,pd
+palo-alto-ca-pd,fremont-ca-pd,Fremont CA PD,CA,pd
+palo-alto-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+palo-alto-ca-pd,hayward-ca-pd,Hayward CA PD,CA,pd
+palo-alto-ca-pd,hillsborough-ca-pd,Hillsborough CA PD,CA,pd
+palo-alto-ca-pd,lincoln-ca-pd,Lincoln CA PD,CA,pd
+palo-alto-ca-pd,livermore-ca-pd,Livermore CA PD,CA,pd
+palo-alto-ca-pd,los-altos-ca-pd,Los Altos CA PD,CA,pd
+palo-alto-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+palo-alto-ca-pd,marin-county-ca-so,Marin County CA SO,CA,so
+palo-alto-ca-pd,menlo-park-ca-pd,Menlo Park CA PD,CA,pd
+palo-alto-ca-pd,mill-valley-ca-pd,Mill Valley CA PD,CA,pd
+palo-alto-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+palo-alto-ca-pd,monterey-county-district-attorneys-office,Monterey County District Attorney's Office,,other
+palo-alto-ca-pd,napa-county-ca-so,Napa County CA SO,CA,so
+palo-alto-ca-pd,newark-ca-pd,Newark CA PD,CA,pd
+palo-alto-ca-pd,oakland-ca-pd,Oakland CA PD,CA,pd
+palo-alto-ca-pd,petaluma-ca-pd,Petaluma CA PD,CA,pd
+palo-alto-ca-pd,pleasant-hill-ca-pd,Pleasant Hill CA PD,CA,pd
+palo-alto-ca-pd,pleasanton-ca-pd,Pleasanton CA PD,CA,pd
+palo-alto-ca-pd,redwood-city-ca-pd,Redwood City CA PD,CA,pd
+palo-alto-ca-pd,rohnert-park-department-of-public-safety-ca,Rohnert Park Department of Public Safety (CA),CA,other
+palo-alto-ca-pd,roseville-ca-pd,Roseville CA PD,CA,pd
+palo-alto-ca-pd,salinas-ca-pd,Salinas CA PD,CA,pd
+palo-alto-ca-pd,san-bruno-ca-pd,San Bruno CA PD,CA,pd
+palo-alto-ca-pd,san-joaquin-county-ca-so,San Joaquin County CA SO,CA,so
+palo-alto-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+palo-alto-ca-pd,san-leandro-ca-pd,San Leandro CA PD,CA,pd
+palo-alto-ca-pd,san-mateo-ca-pd,San Mateo CA PD,CA,pd
+palo-alto-ca-pd,san-mateo-county-ca-so,San Mateo County CA SO,CA,so
+palo-alto-ca-pd,san-pablo-ca-pd,San Pablo CA PD,CA,pd
+palo-alto-ca-pd,san-rafael-ca-pd,San Rafael CA PD,CA,pd
+palo-alto-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+palo-alto-ca-pd,santa-rosa-ca-pd,Santa Rosa CA PD,CA,pd
+palo-alto-ca-pd,seaside-ca-pd,Seaside CA PD,CA,pd
+palo-alto-ca-pd,stanford-university-ca-pd,Stanford University CA PD,CA,school
+palo-alto-ca-pd,suisun-city-ca-pd,Suisun City CA PD,CA,pd
+palo-alto-ca-pd,sunnyvale-ca-pd,Sunnyvale CA PD,CA,pd
+palo-alto-ca-pd,tracy-ca-pd,Tracy CA PD,CA,pd
+palo-alto-ca-pd,union-city-ca-pd,Union City CA PD,CA,pd
+palo-alto-ca-pd,vacaville-ca-pd,Vacaville CA PD,CA,pd
+palo-alto-ca-pd,vallejo-ca-pd,Vallejo CA PD,CA,pd
+palo-alto-ca-pd,walnut-creek-ca-pd,Walnut Creek CA PD,CA,pd
+palo-alto-ca-pd,watsonville-ca-pd,Watsonville CA PD,CA,pd
+palo-alto-ca-pd,west-sacramento-ca-pd,West Sacramento CA PD,CA,pd
+palo-alto-ca-pd,west-valley-mission-college-dist-campus-ca,West Valley Mission College Dist Campus (CA),CA,other
+san-jose-ca-pd,alameda-county-ca-so,Alameda County CA SO,CA,so
+san-jose-ca-pd,alhambra-ca-pd,Alhambra CA PD,CA,pd
+san-jose-ca-pd,amador-county-ca-so,Amador County CA Sheriff's Office,CA,so
+san-jose-ca-pd,anaheim-ca-pd,Anaheim CA PD,CA,pd
+san-jose-ca-pd,anderson-ca-pd,Anderson CA PD,CA,pd
+san-jose-ca-pd,angels-camp-ca-pd,Angels Camp CA PD,CA,pd
+san-jose-ca-pd,antioch-ca-pd,Antioch CA PD,CA,pd
+san-jose-ca-pd,arcadia-ca-pd,Arcadia CA PD,CA,pd
+san-jose-ca-pd,atherton-ca-pd,Atherton CA PD,CA,pd
+san-jose-ca-pd,atwater-ca-pd,Atwater CA PD,CA,pd
+san-jose-ca-pd,auburn-ca-pd,Auburn CA PD,CA,pd
+san-jose-ca-pd,avenal-ca-pd,Avenal CA PD,CA,pd
+san-jose-ca-pd,azusa-ca-pd,Azusa CA PD,CA,pd
+san-jose-ca-pd,bakersfield-ca-pd,Bakersfield CA PD,CA,pd
+san-jose-ca-pd,baldwin-park-ca-pd,Baldwin Park CA PD,CA,pd
+san-jose-ca-pd,beaumont-ca-pd,Beaumont CA PD,CA,pd
+san-jose-ca-pd,bell-ca-pd,Bell CA PD,CA,pd
+san-jose-ca-pd,bell-gardens-ca-pd,Bell Gardens CA PD,CA,pd
+san-jose-ca-pd,belmont-ca-pd,Belmont CA PD,CA,pd
+san-jose-ca-pd,belvedere-ca-pd,Belvedere CA PD,CA,pd
+san-jose-ca-pd,benicia-ca-pd,Benicia CA PD,CA,pd
+san-jose-ca-pd,berkeley-ca-pd,Berkeley CA PD,CA,pd
+san-jose-ca-pd,beverly-hills-ca-pd,Beverly Hills CA PD,CA,pd
+san-jose-ca-pd,blue-lake-rancheria-tribal-pd,Blue Lake Rancheria Tribal PD,,pd
+san-jose-ca-pd,brawley-ca-pd,Brawley CA PD,CA,pd
+san-jose-ca-pd,brentwood-ca-pd,Brentwood CA PD,CA,pd
+san-jose-ca-pd,brisbane-ca-pd,Brisbane CA PD,CA,pd
+san-jose-ca-pd,buena-park-ca-pd,Buena Park CA PD,CA,pd
+san-jose-ca-pd,burbank-airport-ca-pd,Burbank Airport CA PD,CA,pd
+san-jose-ca-pd,burbank-ca-pd,Burbank CA PD,CA,pd
+san-jose-ca-pd,burlingame-ca-pd,Burlingame CA PD,CA,pd
+san-jose-ca-pd,ca-iipay-nation-of-santa-ysabel,CA Iipay Nation of Santa Ysabel,CA,other
+san-jose-ca-pd,cal-fire,Cal Fire,,other
+san-jose-ca-pd,calexico-ca-pd,Calexico CA PD,CA,pd
+san-jose-ca-pd,california-department-of-corrections,California Department of Corrections,CA,other
+san-jose-ca-pd,california-department-of-fish-wildlife-ca,California Department of Fish & Wildlife (CA),CA,other
+san-jose-ca-pd,california-highway-patrol,California Highway Patrol,CA,other
+san-jose-ca-pd,california-state-parks,California State Parks,CA,other
+san-jose-ca-pd,california-state-university-long-beach-campus-pd,California State University Long Beach Campus PD,,pd
+san-jose-ca-pd,calistoga-ca-pd,Calistoga CA PD,CA,pd
+san-jose-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+san-jose-ca-pd,capitola-ca-pd,Capitola CA PD,CA,pd
+san-jose-ca-pd,carmel-ca-pd,Carmel CA PD,CA,pd
+san-jose-ca-pd,cathedral-city-ca-pd,Cathedral City CA PD,CA,pd
+san-jose-ca-pd,cerritos-college-ca-pd,Cerritos College CA PD,CA,school
+san-jose-ca-pd,chino-ca-pd,Chino CA PD,CA,pd
+san-jose-ca-pd,chula-vista-ca-pd,Chula Vista CA PD,CA,pd
+san-jose-ca-pd,citrus-heights-ca-pd,Citrus Heights CA PD,CA,pd
+san-jose-ca-pd,city-of-agoura-hills-ca-lasd,City of Agoura Hills CA (LASD),CA,other
+san-jose-ca-pd,city-of-commerce-ca-lasd,City of Commerce CA (LASD),CA,other
+san-jose-ca-pd,city-of-diamond-bar-ca-lasd,City of Diamond Bar CA (LASD),CA,other
+san-jose-ca-pd,city-of-duarte-ca-lasd,City of Duarte CA (LASD),CA,other
+san-jose-ca-pd,city-of-lemoore-ca,City of Lemoore CA,CA,other
+san-jose-ca-pd,city-of-newman-ca-pd,City of Newman CA PD,CA,pd
+san-jose-ca-pd,city-of-palmdale-ca-lasd,City of Palmdale CA (LASD),CA,other
+san-jose-ca-pd,city-of-pico-rivera-ca-lasd,City of Pico Rivera CA (LASD),CA,other
+san-jose-ca-pd,city-of-riverside-ca-pd,City of Riverside CA PD,CA,pd
+san-jose-ca-pd,city-of-rosemead-ca-lasd,City of Rosemead CA (LASD),CA,other
+san-jose-ca-pd,city-of-santa-clarita-ca-lasd,City of Santa Clarita CA (LASD),CA,other
+san-jose-ca-pd,city-of-south-el-monte-ca-lasd,City of South El Monte CA (LASD),CA,other
+san-jose-ca-pd,city-of-walnut-ca-lasd,City of Walnut CA (LASD),CA,other
+san-jose-ca-pd,city-of-west-hollywood-ca-lasd,City of West Hollywood CA (LASD),CA,other
+san-jose-ca-pd,clayton-ca-pd,Clayton CA PD,CA,pd
+san-jose-ca-pd,clearlake-ca-pd,Clearlake CA PD,CA,pd
+san-jose-ca-pd,cloverdale-ca-pd,Cloverdale CA PD,CA,pd
+san-jose-ca-pd,colma-ca-pd,Colma CA PD,CA,pd
+san-jose-ca-pd,colton-ca-pd,Colton CA PD,CA,pd
+san-jose-ca-pd,concord-ca-pd,Concord CA PD,CA,pd
+san-jose-ca-pd,contra-costa-county-ca-so,Contra Costa County CA SO,CA,so
+san-jose-ca-pd,corcoran-ca-pd,Corcoran CA PD,CA,pd
+san-jose-ca-pd,corona-ca-pd,Corona CA PD,CA,pd
+san-jose-ca-pd,coronado-ca-pd,Coronado CA PD,CA,pd
+san-jose-ca-pd,costa-mesa-ca-pd,Costa Mesa CA PD,CA,pd
+san-jose-ca-pd,covina-ca-pd,Covina CA PD,CA,pd
+san-jose-ca-pd,culver-city-ca-pd,Culver City CA PD,CA,pd
+san-jose-ca-pd,cypress-ca-pd,Cypress CA PD,CA,pd
+san-jose-ca-pd,daly-city-ca-pd,Daly City CA PD,CA,pd
+san-jose-ca-pd,danville-ca-pd,Danville CA PD,CA,pd
+san-jose-ca-pd,delano-ca-pd,Delano CA PD,CA,pd
+san-jose-ca-pd,desert-hot-springs-ca-pd,Desert Hot Springs CA PD,CA,pd
+san-jose-ca-pd,dinuba-ca-pd,Dinuba CA PD,CA,pd
+san-jose-ca-pd,dixon-ca-pd,Dixon CA PD,CA,pd
+san-jose-ca-pd,downey-ca-pd,Downey PD CA,CA,pd
+san-jose-ca-pd,dublin-ca-pd,Dublin CA PD,CA,pd
+san-jose-ca-pd,east-bay-parks-ca-pd,East Bay Parks CA PD,CA,pd
+san-jose-ca-pd,east-palo-alto-ca-pd,East Palo Alto CA PD,CA,pd
+san-jose-ca-pd,el-cajon-ca-pd,El Cajon CA PD,CA,pd
+san-jose-ca-pd,el-centro-ca-pd,El Centro CA PD,CA,pd
+san-jose-ca-pd,el-dorado-county-ca-so,El Dorado County CA SO,CA,so
+san-jose-ca-pd,el-monte-ca-pd,El Monte CA PD,CA,pd
+san-jose-ca-pd,el-segundo-ca-pd,El Segundo CA PD,CA,pd
+san-jose-ca-pd,elk-grove-ca-pd,Elk Grove CA PD,CA,pd
+san-jose-ca-pd,emeryville-ca-pd,Emeryville CA PD,CA,pd
+san-jose-ca-pd,escalon-ca-pd,Escalon CA PD,CA,pd
+san-jose-ca-pd,escondido-ca-pd,Escondido CA PD,CA,pd
+san-jose-ca-pd,fairfield-ca-pd,Fairfield CA PD,CA,pd
+san-jose-ca-pd,folsom-ca-pd,Folsom CA PD,CA,pd
+san-jose-ca-pd,fontana-ca-pd,Fontana CA PD,CA,pd
+san-jose-ca-pd,foothill-deanza-ca-pd,Foothill-DeAnza CA PD,CA,pd
+san-jose-ca-pd,fort-bragg-ca-pd,Fort Bragg CA PD,CA,pd
+san-jose-ca-pd,foster-city-ca-pd,Foster City CA PD,CA,pd
+san-jose-ca-pd,fountain-valley-ca-pd,Fountain Valley CA PD,CA,pd
+san-jose-ca-pd,fowler-ca-pd,Fowler CA PD,CA,pd
+san-jose-ca-pd,fremont-ca-pd,Fremont CA PD,CA,pd
+san-jose-ca-pd,fresno-ca-pd,Fresno CA PD,CA,pd
+san-jose-ca-pd,fullerton-ca-pd,Fullerton CA PD,CA,pd
+san-jose-ca-pd,galt-ca-pd,Galt CA PD,CA,pd
+san-jose-ca-pd,garden-grove-ca-pd,Garden Grove CA PD,CA,pd
+san-jose-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+san-jose-ca-pd,glendora-ca-pd,Glendora (CA) PD,CA,pd
+san-jose-ca-pd,greenfield-ca-pd,Greenfield CA PD,CA,pd
+san-jose-ca-pd,grover-beach-ca-pd,Grover Beach CA PD,CA,pd
+san-jose-ca-pd,gustine-ca-pd,Gustine PD CA,CA,pd
+san-jose-ca-pd,hanford-ca-pd,Hanford CA PD,CA,pd
+san-jose-ca-pd,hayward-ca-pd,Hayward CA PD,CA,pd
+san-jose-ca-pd,hemet-ca-pd,Hemet CA PD,CA,pd
+san-jose-ca-pd,hercules-ca-pd,Hercules CA PD,CA,pd
+san-jose-ca-pd,hermosa-beach-ca-pd,Hermosa Beach PD CA,CA,pd
+san-jose-ca-pd,hillsborough-ca-pd,Hillsborough CA PD,CA,pd
+san-jose-ca-pd,hollister-ca-pd,Hollister CA PD,CA,pd
+san-jose-ca-pd,humboldt-county-ca-so,Humboldt County CA SO,CA,so
+san-jose-ca-pd,huntington-beach-ca-pd,Huntington Beach CA PD,CA,pd
+san-jose-ca-pd,imperial-city-ca-pd,Imperial City CA PD,CA,pd
+san-jose-ca-pd,imperial-county-ca-so,Imperial County CA SO,CA,so
+san-jose-ca-pd,indio-ca-pd,Indio CA PD,CA,pd
+san-jose-ca-pd,irvine-ca-pd,Irvine CA PD,CA,pd
+san-jose-ca-pd,irwindale-ca-pd,Irwindale CA PD,CA,pd
+san-jose-ca-pd,kerman-ca-pd,Kerman CA PD,CA,pd
+san-jose-ca-pd,kern-county-ca-so,Kern County CA SO,CA,so
+san-jose-ca-pd,kern-county-fire-department-ca-arson-investigation-unit,Kern County Fire Department CA - Arson Investigation Unit,CA,other
+san-jose-ca-pd,kings-county-ca-das-office,Kings County CA DAs Office,CA,other
+san-jose-ca-pd,kings-county-ca-so,Kings County CA SO,CA,so
+san-jose-ca-pd,kingsburg-ca-pd,Kingsburg CA PD,CA,pd
+san-jose-ca-pd,la-canada-flintridge-ca-lasd,La Canada Flintridge CA (LASD),CA,other
+san-jose-ca-pd,la-habra-ca-pd,La Habra CA PD,CA,pd
+san-jose-ca-pd,la-mesa-ca-pd,La Mesa CA PD,CA,pd
+san-jose-ca-pd,la-verne-ca-pd,La Verne CA PD,CA,pd
+san-jose-ca-pd,laguna-beach-ca-pd,Laguna Beach CA PD,CA,pd
+san-jose-ca-pd,lake-county-ca-so,Lake County CA SO,CA,so
+san-jose-ca-pd,lakeport-ca-pd,Lakeport CA PD,CA,pd
+san-jose-ca-pd,lancaster-ca-pd,Lancaster CA PD,CA,pd
+san-jose-ca-pd,lathrop-ca-pd,Lathrop CA PD,CA,pd
+san-jose-ca-pd,lincoln-ca-pd,Lincoln CA PD,CA,pd
+san-jose-ca-pd,livermore-ca-pd,Livermore CA PD,CA,pd
+san-jose-ca-pd,livingston-ca-pd,Livingston CA PD,CA,pd
+san-jose-ca-pd,lodi-ca-pd,Lodi CA PD,CA,pd
+san-jose-ca-pd,lompoc-ca-pd,Lompoc CA PD,CA,pd
+san-jose-ca-pd,los-alamitos-ca-pd,Los Alamitos PD CA,CA,pd
+san-jose-ca-pd,los-altos-ca-pd,Los Altos CA PD,CA,pd
+san-jose-ca-pd,los-angeles-ca-pd,Los Angeles CA PD,CA,pd
+san-jose-ca-pd,los-angeles-county-ca-sd,Los Angeles County CA SD,CA,other
+san-jose-ca-pd,los-angeles-port-police-ca,Los Angeles Port Police CA,CA,other
+san-jose-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+san-jose-ca-pd,madera-county-ca-so,Madera County SO CA,CA,so
+san-jose-ca-pd,manteca-ca-pd,Manteca CA PD,CA,pd
+san-jose-ca-pd,marin-county-ca-da,Marin County CA DA,CA,other
+san-jose-ca-pd,marin-county-ca-so,Marin County CA SO,CA,so
+san-jose-ca-pd,marina-ca-pd,Marina CA PD,CA,pd
+san-jose-ca-pd,mcfarland-ca-pd,McFarland CA PD,CA,pd
+san-jose-ca-pd,mendocino-county-ca-so,Mendocino County CA SO,CA,so
+san-jose-ca-pd,mendota-ca-pd,Mendota CA PD,CA,pd
+san-jose-ca-pd,menifee-ca-pd,Menifee CA PD,CA,pd
+san-jose-ca-pd,menlo-park-ca-pd,Menlo Park CA PD,CA,pd
+san-jose-ca-pd,merced-county-ca-so,Merced County CA SO,CA,so
+san-jose-ca-pd,mill-valley-ca-pd,Mill Valley CA PD,CA,pd
+san-jose-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+san-jose-ca-pd,modoc-county-ca-so,Modoc County CA SO,CA,so
+san-jose-ca-pd,montclair-ca-pd,Montclair CA PD,CA,pd
+san-jose-ca-pd,monterey-ca-pd,Monterey CA PD,CA,pd
+san-jose-ca-pd,monterey-park-ca-pd,Monterey Park CA PD,CA,pd
+san-jose-ca-pd,moraga-ca-pd,Moraga CA PD,CA,pd
+san-jose-ca-pd,morgan-hill-ca-pd,Morgan Hill CA PD,CA,pd
+san-jose-ca-pd,murrieta-ca-pd,Murrieta CA PD,CA,pd
+san-jose-ca-pd,napa-ca-pd,Napa CA PD,CA,pd
+san-jose-ca-pd,napa-county-ca-so,Napa County CA SO,CA,so
+san-jose-ca-pd,national-city-ca-pd,National City CA PD,CA,pd
+san-jose-ca-pd,nevada-city-ca-pd,Nevada City CA PD,CA,pd
+san-jose-ca-pd,nevada-county-ca-so,Nevada County CA SO,CA,so
+san-jose-ca-pd,newark-ca-pd,Newark CA PD,CA,pd
+san-jose-ca-pd,newport-beach-ca-pd,Newport Beach CA PD,CA,pd
+san-jose-ca-pd,novato-ca-pd,Novato CA PD,CA,pd
+san-jose-ca-pd,oakland-ca-pd,Oakland CA PD,CA,pd
+san-jose-ca-pd,oakley-ca-pd,Oakley CA PD,CA,pd
+san-jose-ca-pd,ontario-ca-pd,Ontario CA PD,CA,pd
+san-jose-ca-pd,orange-ca-pd,Orange CA PD,CA,pd
+san-jose-ca-pd,orange-county-ca-da-office,Orange County (CA) DA Office,CA,other
+san-jose-ca-pd,orange-county-ca-so,Orange County SO CA,CA,so
+san-jose-ca-pd,orange-county-fire-authority-ca,Orange County Fire Authority (CA),CA,other
+san-jose-ca-pd,oroville-ca-pd,Oroville CA PD,CA,pd
+san-jose-ca-pd,pacific-grove-ca-pd,Pacific Grove CA PD,CA,pd
+san-jose-ca-pd,pacifica-ca-pd,Pacifica CA PD,CA,pd
+san-jose-ca-pd,palm-springs-ca-pd,Palm Springs CA PD,CA,pd
+san-jose-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+san-jose-ca-pd,pasadena-ca-pd,Pasadena CA PD,CA,pd
+san-jose-ca-pd,petaluma-ca-pd,Petaluma CA PD,CA,pd
+san-jose-ca-pd,piedmont-ca-pd,Piedmont CA PD,CA,pd
+san-jose-ca-pd,placentia-ca-pd,Placentia CA PD,CA,pd
+san-jose-ca-pd,placer-county-ca-da-office,Placer County CA DA Office,CA,other
+san-jose-ca-pd,placer-county-ca-so,Placer County CA SO,CA,so
+san-jose-ca-pd,pleasant-hill-ca-pd,Pleasant Hill CA PD,CA,pd
+san-jose-ca-pd,pleasanton-ca-pd,Pleasanton CA PD,CA,pd
+san-jose-ca-pd,pomona-ca-pd,Pomona CA PD,CA,pd
+san-jose-ca-pd,port-of-stockton-ca-pd,Port of Stockton CA PD,CA,pd
+san-jose-ca-pd,porterville-ca-pd,Porterville CA PD,CA,pd
+san-jose-ca-pd,redondo-beach-ca-pd,Redondo Beach CA PD,CA,pd
+san-jose-ca-pd,redwood-city-ca-pd,Redwood City CA PD,CA,pd
+san-jose-ca-pd,reedley-ca-pd,Reedley CA PD,CA,pd
+san-jose-ca-pd,rialto-ca-pd,Rialto PD CA,CA,pd
+san-jose-ca-pd,richmond-ca-pd,Richmond CA PD,CA,pd
+san-jose-ca-pd,ridgecrest-ca-pd,Ridgecrest CA PD,CA,pd
+san-jose-ca-pd,rio-hondo-college-ca-pd,Rio Hondo College PD CA,CA,pd
+san-jose-ca-pd,rio-vista-ca-pd,Rio Vista CA PD,CA,pd
+san-jose-ca-pd,riv-co-arson-tf-ca-pd,RIV CO ARSON TF CA PD,CA,pd
+san-jose-ca-pd,riverside-co-ca-dpss,Riverside Co CA DPSS,CA,other
+san-jose-ca-pd,riverside-county-ca-district-attorney,Riverside County CA District Attorney,CA,other
+san-jose-ca-pd,riverside-county-ca-so,Riverside County CA SO,CA,so
+san-jose-ca-pd,rohnert-park-department-of-public-safety-ca,Rohnert Park Department of Public Safety (CA),CA,other
+san-jose-ca-pd,roseville-ca-pd,Roseville CA PD,CA,pd
+san-jose-ca-pd,sacramento-ca-da,Sacramento CA DA,CA,other
+san-jose-ca-pd,sacramento-county-ca-so,Sacramento County CA SO,CA,so
+san-jose-ca-pd,salinas-ca-pd,Salinas CA PD,CA,pd
+san-jose-ca-pd,san-benito-county-ca-so,San Benito County SO CA,CA,so
+san-jose-ca-pd,san-bernardino-ca-pd,San Bernardino CA PD,CA,pd
+san-jose-ca-pd,san-bernardino-county-ca-fd,San Bernardino County CA FD,CA,other
+san-jose-ca-pd,san-bernardino-county-ca-sd,San Bernardino County CA SD,CA,other
+san-jose-ca-pd,san-bruno-ca-pd,San Bruno CA PD,CA,pd
+san-jose-ca-pd,san-diego-ca-pd,San Diego CA PD,CA,pd
+san-jose-ca-pd,san-diego-county-ca-so,San Diego County CA SO,CA,so
+san-jose-ca-pd,san-diego-county-district-attorney,San Diego County District Attorney,,other
+san-jose-ca-pd,san-diego-harbor-ca-pd,San Diego Harbor CA PD,CA,pd
+san-jose-ca-pd,san-fernando-ca-pd,San Fernando CA PD,CA,pd
+san-jose-ca-pd,san-francisco-ca-pd,San Francisco CA PD,CA,pd
+san-jose-ca-pd,san-francisco-district-attorney-ca,San Francisco District Attorney CA,CA,other
+san-jose-ca-pd,san-gabriel-ca-pd,San Gabriel CA PD,CA,pd
+san-jose-ca-pd,san-joaquin-county-ca-so,San Joaquin County CA SO,CA,so
+san-jose-ca-pd,san-joaquin-delta-college-ca-pd,San Joaquin Delta College PD (CA),CA,pd
+san-jose-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+san-jose-ca-pd,san-jose-state-university-ca,San Jose State University CA,CA,school
+san-jose-ca-pd,san-leandro-ca-pd,San Leandro CA PD,CA,pd
+san-jose-ca-pd,san-luis-obispo-ca-pd,San Luis Obispo CA PD,CA,pd
+san-jose-ca-pd,san-luis-obispo-county-ca-so,San Luis Obispo County (CA) Sheriff,CA,so
+san-jose-ca-pd,san-mateo-ca-pd,San Mateo CA PD,CA,pd
+san-jose-ca-pd,san-mateo-county-ca-so,San Mateo County CA SO,CA,so
+san-jose-ca-pd,san-pablo-ca-pd,San Pablo CA PD,CA,pd
+san-jose-ca-pd,san-pasqual-ca-pd,San Pasqual CA PD,CA,pd
+san-jose-ca-pd,san-rafael-ca-pd,San Rafael CA PD,CA,pd
+san-jose-ca-pd,san-ramon-ca-pd,San Ramon CA PD,CA,pd
+san-jose-ca-pd,sand-city-ca-pd,Sand City CA PD,CA,pd
+san-jose-ca-pd,sanger-ca-pd,Sanger CA PD,CA,pd
+san-jose-ca-pd,santa-ana-ca-pd,Santa Ana CA PD,CA,pd
+san-jose-ca-pd,santa-barbara-county-ca-so,Santa Barbara County CA SO,CA,so
+san-jose-ca-pd,santa-barbara-county-district-attorney-ca,Santa Barbara County District Attorney CA,CA,other
+san-jose-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+san-jose-ca-pd,santa-clara-county-ca-so,Santa Clara County CA SO,CA,so
+san-jose-ca-pd,santa-clara-da-ca,Santa Clara DA CA,CA,other
+san-jose-ca-pd,santa-monica-ca-pd,Santa Monica CA PD,CA,pd
+san-jose-ca-pd,santa-rosa-ca-pd,Santa Rosa CA PD,CA,pd
+san-jose-ca-pd,sausalito-ca-pd,Sausalito CA PD,CA,pd
+san-jose-ca-pd,seal-beach-ca-pd,Seal Beach CA PD,CA,pd
+san-jose-ca-pd,seaside-ca-pd,Seaside CA PD,CA,pd
+san-jose-ca-pd,sequoias-community-college-district-ca-pd,Sequoias Community College District CA PD,CA,school
+san-jose-ca-pd,simi-valley-ca-pd,Simi Valley CA PD,CA,pd
+san-jose-ca-pd,solano-county-ca-so,Solano County CA SO,CA,so
+san-jose-ca-pd,solano-county-da-ca,Solano County DA CA,CA,other
+san-jose-ca-pd,soledad-ca-pd,Soledad CA PD,CA,pd
+san-jose-ca-pd,sonoma-county-ca-so,Sonoma County CA SO,CA,so
+san-jose-ca-pd,south-pasadena-ca-pd,South Pasadena CA PD,CA,pd
+san-jose-ca-pd,south-san-francisco-ca-pd,South San Francisco CA PD,CA,pd
+san-jose-ca-pd,stallion-springs-ca-pd,Stallion Springs CA PD,CA,pd
+san-jose-ca-pd,stanford-university-ca-pd,Stanford University CA PD,CA,school
+san-jose-ca-pd,stockton-ca-pd,Stockton CA PD,CA,pd
+san-jose-ca-pd,suisun-city-ca-pd,Suisun City CA PD,CA,pd
+san-jose-ca-pd,sunnyvale-ca-pd,Sunnyvale CA PD,CA,pd
+san-jose-ca-pd,sutter-county-ca-so,Sutter County CA SO,CA,so
+san-jose-ca-pd,taft-ca-pd,Taft CA PD,CA,pd
+san-jose-ca-pd,tehachapi-ca-pd,Tehachapi CA PD,CA,pd
+san-jose-ca-pd,tehama-county-ca-so,Tehama County CA SO,CA,so
+san-jose-ca-pd,tiburon-ca-pd,Tiburon CA PD,CA,pd
+san-jose-ca-pd,tracy-ca-pd,Tracy CA PD,CA,pd
+san-jose-ca-pd,truckee-ca-pd,Truckee CA PD,CA,pd
+san-jose-ca-pd,tulare-ca-pd,Tulare CA PD,CA,pd
+san-jose-ca-pd,tulare-county-ca-so,Tulare County CA SO,CA,so
+san-jose-ca-pd,turlock-ca-pd,Turlock CA PD,CA,pd
+san-jose-ca-pd,tustin-ca-pd,Tustin CA PD,CA,pd
+san-jose-ca-pd,ukiah-ca-pd,Ukiah CA PD,CA,pd
+san-jose-ca-pd,union-city-ca-pd,Union City CA PD,CA,pd
+san-jose-ca-pd,university-of-ca-santa-barbara-ca-pd,University of CA - Santa Barbara CA PD,CA,school
+san-jose-ca-pd,university-of-california,University of California,,school
+san-jose-ca-pd,upland-ca-pd,Upland CA PD,CA,pd
+san-jose-ca-pd,vacaville-ca-pd,Vacaville CA PD,CA,pd
+san-jose-ca-pd,vallejo-ca-pd,Vallejo CA PD,CA,pd
+san-jose-ca-pd,ventura-ca-pd,Ventura CA PD,CA,pd
+san-jose-ca-pd,ventura-county-ca-so,Ventura County CA SO,CA,so
+san-jose-ca-pd,ventura-county-district-attorneys-office-ca,Ventura County District Attorney's Office CA,CA,other
+san-jose-ca-pd,vernon-ca-pd,Vernon CA PD,CA,pd
+san-jose-ca-pd,visalia-ca-pd,Visalia CA PD,CA,pd
+san-jose-ca-pd,walnut-creek-ca-pd,Walnut Creek CA PD,CA,pd
+san-jose-ca-pd,watsonville-ca-pd,Watsonville CA PD,CA,pd
+san-jose-ca-pd,west-covina-ca-pd,West Covina CA PD,CA,pd
+san-jose-ca-pd,west-sacramento-ca-pd,West Sacramento CA PD,CA,pd
+san-jose-ca-pd,west-valley-mission-college-dist-campus-ca,West Valley Mission College Dist Campus (CA),CA,other
+san-jose-ca-pd,westminster-ca-pd,Westminster CA PD,CA,pd
+san-jose-ca-pd,wheatland-ca-pd,Wheatland CA PD,CA,pd
+san-jose-ca-pd,whittier-ca-pd,Whittier CA PD,CA,pd
+san-jose-ca-pd,williams-ca-pd,Williams CA PD,CA,pd
+san-jose-ca-pd,willits-ca-pd,Willits CA PD,CA,pd
+san-jose-ca-pd,winters-ca-pd,Winters CA PD,CA,pd
+san-jose-ca-pd,woodlake-ca-pd,Woodlake CA PD,CA,pd
+san-jose-ca-pd,woodland-ca-pd,Woodland CA PD,CA,pd
+san-jose-ca-pd,yolo-county-ca-so,Yolo County CA SO,CA,so
+san-jose-ca-pd,yreka-ca-pd,Yreka CA PD,CA,pd
+san-jose-ca-pd,yuba-city-ca-pd,Yuba City CA PD,CA,pd
+san-jose-ca-pd,yuba-county-ca-so,Yuba County CA SO,CA,so
+san-jose-state-university-ca-pd,alameda-county-ca-so,Alameda County CA SO,CA,so
+san-jose-state-university-ca-pd,amador-county-ca-so,Amador County CA Sheriff's Office,CA,so
+san-jose-state-university-ca-pd,anaheim-ca-pd,Anaheim CA PD,CA,pd
+san-jose-state-university-ca-pd,antioch-ca-pd,Antioch CA PD,CA,pd
+san-jose-state-university-ca-pd,arcadia-ca-pd,Arcadia CA PD,CA,pd
+san-jose-state-university-ca-pd,bear-valley-springs-ca-pd,Bear Valley Springs CA PD,CA,pd
+san-jose-state-university-ca-pd,bell-ca-pd,Bell CA PD,CA,pd
+san-jose-state-university-ca-pd,benicia-ca-pd,Benicia CA PD,CA,pd
+san-jose-state-university-ca-pd,berkeley-ca-pd,Berkeley CA PD,CA,pd
+san-jose-state-university-ca-pd,beverly-hills-unified-school-district-ca,Beverly Hills Unified School District CA,CA,school
+san-jose-state-university-ca-pd,blythe-ca-pd,Blythe CA PD,CA,pd
+san-jose-state-university-ca-pd,brawley-ca-pd,Brawley CA PD,CA,pd
+san-jose-state-university-ca-pd,burbank-ca-pd,Burbank CA PD,CA,pd
+san-jose-state-university-ca-pd,burlingame-ca-pd,Burlingame CA PD,CA,pd
+san-jose-state-university-ca-pd,cal-fire,Cal Fire,,other
+san-jose-state-university-ca-pd,california-department-of-corrections,California Department of Corrections,CA,other
+san-jose-state-university-ca-pd,california-department-of-fish-wildlife-ca,California Department of Fish & Wildlife (CA),CA,other
+san-jose-state-university-ca-pd,california-highway-patrol,California Highway Patrol,CA,other
+san-jose-state-university-ca-pd,calistoga-ca-pd,Calistoga CA PD,CA,pd
+san-jose-state-university-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+san-jose-state-university-ca-pd,capitola-ca-pd,Capitola CA PD,CA,pd
+san-jose-state-university-ca-pd,cerritos-college-ca-pd,Cerritos College CA PD,CA,school
+san-jose-state-university-ca-pd,citrus-heights-ca-pd,Citrus Heights CA PD,CA,pd
+san-jose-state-university-ca-pd,city-of-agoura-hills-ca-lasd,City of Agoura Hills CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-commerce-ca-lasd,City of Commerce CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-diamond-bar-ca-lasd,City of Diamond Bar CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-duarte-ca-lasd,City of Duarte CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-lemoore-ca,City of Lemoore CA,CA,other
+san-jose-state-university-ca-pd,city-of-pico-rivera-ca-lasd,City of Pico Rivera CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-rosemead-ca-lasd,City of Rosemead CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-santa-clarita-ca-lasd,City of Santa Clarita CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-south-el-monte-ca-lasd,City of South El Monte CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-walnut-ca-lasd,City of Walnut CA (LASD),CA,other
+san-jose-state-university-ca-pd,city-of-west-hollywood-ca-lasd,City of West Hollywood CA (LASD),CA,other
+san-jose-state-university-ca-pd,clayton-ca-pd,Clayton CA PD,CA,pd
+san-jose-state-university-ca-pd,cloverdale-ca-pd,Cloverdale CA PD,CA,pd
+san-jose-state-university-ca-pd,colma-ca-pd,Colma CA PD,CA,pd
+san-jose-state-university-ca-pd,concord-ca-pd,Concord CA PD,CA,pd
+san-jose-state-university-ca-pd,contra-costa-county-ca-so,Contra Costa County CA SO,CA,so
+san-jose-state-university-ca-pd,corona-ca-pd,Corona CA PD,CA,pd
+san-jose-state-university-ca-pd,coronado-ca-pd,Coronado CA PD,CA,pd
+san-jose-state-university-ca-pd,costa-mesa-ca-pd,Costa Mesa CA PD,CA,pd
+san-jose-state-university-ca-pd,cypress-ca-pd,Cypress CA PD,CA,pd
+san-jose-state-university-ca-pd,daly-city-ca-pd,Daly City CA PD,CA,pd
+san-jose-state-university-ca-pd,danville-ca-pd,Danville CA PD,CA,pd
+san-jose-state-university-ca-pd,desert-hot-springs-ca-pd,Desert Hot Springs CA PD,CA,pd
+san-jose-state-university-ca-pd,dinuba-ca-pd,Dinuba CA PD,CA,pd
+san-jose-state-university-ca-pd,dixon-ca-pd,Dixon CA PD,CA,pd
+san-jose-state-university-ca-pd,dublin-ca-pd,Dublin CA PD,CA,pd
+san-jose-state-university-ca-pd,east-bay-parks-ca-pd,East Bay Parks CA PD,CA,pd
+san-jose-state-university-ca-pd,east-palo-alto-ca-pd,East Palo Alto CA PD,CA,pd
+san-jose-state-university-ca-pd,el-cajon-ca-pd,El Cajon CA PD,CA,pd
+san-jose-state-university-ca-pd,el-centro-ca-pd,El Centro CA PD,CA,pd
+san-jose-state-university-ca-pd,emeryville-ca-pd,Emeryville CA PD,CA,pd
+san-jose-state-university-ca-pd,escalon-ca-pd,Escalon CA PD,CA,pd
+san-jose-state-university-ca-pd,fairfield-ca-pd,Fairfield CA PD,CA,pd
+san-jose-state-university-ca-pd,folsom-ca-pd,Folsom CA PD,CA,pd
+san-jose-state-university-ca-pd,fontana-ca-pd,Fontana CA PD,CA,pd
+san-jose-state-university-ca-pd,foothill-deanza-ca-pd,Foothill-DeAnza CA PD,CA,pd
+san-jose-state-university-ca-pd,fowler-ca-pd,Fowler CA PD,CA,pd
+san-jose-state-university-ca-pd,fresno-ca-pd,Fresno CA PD,CA,pd
+san-jose-state-university-ca-pd,fullerton-ca-pd,Fullerton CA PD,CA,pd
+san-jose-state-university-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+san-jose-state-university-ca-pd,glendora-ca-pd,Glendora (CA) PD,CA,pd
+san-jose-state-university-ca-pd,greenfield-ca-pd,Greenfield CA PD,CA,pd
+san-jose-state-university-ca-pd,grover-beach-ca-pd,Grover Beach CA PD,CA,pd
+san-jose-state-university-ca-pd,hayward-ca-pd,Hayward CA PD,CA,pd
+san-jose-state-university-ca-pd,hercules-ca-pd,Hercules CA PD,CA,pd
+san-jose-state-university-ca-pd,hillsborough-ca-pd,Hillsborough CA PD,CA,pd
+san-jose-state-university-ca-pd,huntington-beach-ca-pd,Huntington Beach CA PD,CA,pd
+san-jose-state-university-ca-pd,imperial-county-ca-so,Imperial County CA SO,CA,so
+san-jose-state-university-ca-pd,irvine-ca-pd,Irvine CA PD,CA,pd
+san-jose-state-university-ca-pd,kern-county-fire-department-ca-arson-investigation-unit,Kern County Fire Department CA - Arson Investigation Unit,CA,other
+san-jose-state-university-ca-pd,la-canada-flintridge-ca-lasd,La Canada Flintridge CA (LASD),CA,other
+san-jose-state-university-ca-pd,la-habra-ca-pd,La Habra CA PD,CA,pd
+san-jose-state-university-ca-pd,la-verne-ca-pd,La Verne CA PD,CA,pd
+san-jose-state-university-ca-pd,lancaster-ca-pd,Lancaster CA PD,CA,pd
+san-jose-state-university-ca-pd,livermore-ca-pd,Livermore CA PD,CA,pd
+san-jose-state-university-ca-pd,lompoc-ca-pd,Lompoc CA PD,CA,pd
+san-jose-state-university-ca-pd,los-alamitos-ca-pd,Los Alamitos PD CA,CA,pd
+san-jose-state-university-ca-pd,los-angeles-port-police-ca,Los Angeles Port Police CA,CA,other
+san-jose-state-university-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+san-jose-state-university-ca-pd,madera-county-ca-so,Madera County SO CA,CA,so
+san-jose-state-university-ca-pd,marina-ca-pd,Marina CA PD,CA,pd
+san-jose-state-university-ca-pd,mendocino-county-ca-so,Mendocino County CA SO,CA,so
+san-jose-state-university-ca-pd,merced-county-ca-so,Merced County CA SO,CA,so
+san-jose-state-university-ca-pd,monterey-ca-pd,Monterey CA PD,CA,pd
+san-jose-state-university-ca-pd,moraga-ca-pd,Moraga CA PD,CA,pd
+san-jose-state-university-ca-pd,murrieta-ca-pd,Murrieta CA PD,CA,pd
+san-jose-state-university-ca-pd,napa-ca-pd,Napa CA PD,CA,pd
+san-jose-state-university-ca-pd,napa-county-ca-so,Napa County CA SO,CA,so
+san-jose-state-university-ca-pd,newport-beach-ca-pd,Newport Beach CA PD,CA,pd
+san-jose-state-university-ca-pd,oakley-ca-pd,Oakley CA PD,CA,pd
+san-jose-state-university-ca-pd,ontario-ca-pd,Ontario CA PD,CA,pd
+san-jose-state-university-ca-pd,orange-ca-pd,Orange CA PD,CA,pd
+san-jose-state-university-ca-pd,orange-county-fire-authority-ca,Orange County Fire Authority (CA),CA,other
+san-jose-state-university-ca-pd,oroville-ca-pd,Oroville CA PD,CA,pd
+san-jose-state-university-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+san-jose-state-university-ca-pd,pasadena-ca-pd,Pasadena CA PD,CA,pd
+san-jose-state-university-ca-pd,pleasant-hill-ca-pd,Pleasant Hill CA PD,CA,pd
+san-jose-state-university-ca-pd,pleasanton-ca-pd,Pleasanton CA PD,CA,pd
+san-jose-state-university-ca-pd,redwood-city-ca-pd,Redwood City CA PD,CA,pd
+san-jose-state-university-ca-pd,reedley-ca-pd,Reedley CA PD,CA,pd
+san-jose-state-university-ca-pd,ridgecrest-ca-pd,Ridgecrest CA PD,CA,pd
+san-jose-state-university-ca-pd,riverside-co-ca-dpss,Riverside Co CA DPSS,CA,other
+san-jose-state-university-ca-pd,riverside-county-ca-district-attorney,Riverside County CA District Attorney,CA,other
+san-jose-state-university-ca-pd,rohnert-park-department-of-public-safety-ca,Rohnert Park Department of Public Safety (CA),CA,other
+san-jose-state-university-ca-pd,sacramento-ca-da,Sacramento CA DA,CA,other
+san-jose-state-university-ca-pd,salinas-ca-pd,Salinas CA PD,CA,pd
+san-jose-state-university-ca-pd,san-benito-county-ca-so,San Benito County SO CA,CA,so
+san-jose-state-university-ca-pd,san-bernardino-ca-pd,San Bernardino CA PD,CA,pd
+san-jose-state-university-ca-pd,san-bernardino-county-ca-fd,San Bernardino County CA FD,CA,other
+san-jose-state-university-ca-pd,san-bernardino-county-ca-human-services-law-enforcement,San Bernardino County CA Human Services [Law Enforcement],CA,other
+san-jose-state-university-ca-pd,san-bruno-ca-pd,San Bruno CA PD,CA,pd
+san-jose-state-university-ca-pd,san-diego-county-district-attorney,San Diego County District Attorney,,other
+san-jose-state-university-ca-pd,san-fernando-ca-pd,San Fernando CA PD,CA,pd
+san-jose-state-university-ca-pd,san-joaquin-county-ca-so,San Joaquin County CA SO,CA,so
+san-jose-state-university-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+san-jose-state-university-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+san-jose-state-university-ca-pd,san-leandro-ca-pd,San Leandro CA PD,CA,pd
+san-jose-state-university-ca-pd,san-luis-obispo-county-ca-so,San Luis Obispo County (CA) Sheriff,CA,so
+san-jose-state-university-ca-pd,san-pasqual-ca-pd,San Pasqual CA PD,CA,pd
+san-jose-state-university-ca-pd,sanger-ca-pd,Sanger CA PD,CA,pd
+san-jose-state-university-ca-pd,santa-ana-ca-pd,Santa Ana CA PD,CA,pd
+san-jose-state-university-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+san-jose-state-university-ca-pd,santa-clara-county-ca-so,Santa Clara County CA SO,CA,so
+san-jose-state-university-ca-pd,sausalito-ca-pd,Sausalito CA PD,CA,pd
+san-jose-state-university-ca-pd,seal-beach-ca-pd,Seal Beach CA PD,CA,pd
+san-jose-state-university-ca-pd,seaside-ca-pd,Seaside CA PD,CA,pd
+san-jose-state-university-ca-pd,sequoias-community-college-district-ca-pd,Sequoias Community College District CA PD,CA,school
+san-jose-state-university-ca-pd,solano-county-da-ca,Solano County DA CA,CA,other
+san-jose-state-university-ca-pd,stockton-ca-pd,Stockton CA PD,CA,pd
+san-jose-state-university-ca-pd,taft-ca-pd,Taft CA PD,CA,pd
+san-jose-state-university-ca-pd,tehama-county-ca-so,Tehama County CA SO,CA,so
+san-jose-state-university-ca-pd,tiburon-ca-pd,Tiburon CA PD,CA,pd
+san-jose-state-university-ca-pd,tracy-ca-pd,Tracy CA PD,CA,pd
+san-jose-state-university-ca-pd,tulare-county-ca-so,Tulare County CA SO,CA,so
+san-jose-state-university-ca-pd,turlock-ca-pd,Turlock CA PD,CA,pd
+san-jose-state-university-ca-pd,union-city-ca-pd,Union City CA PD,CA,pd
+san-jose-state-university-ca-pd,university-of-ca-santa-barbara-ca-pd,University of CA - Santa Barbara CA PD,CA,school
+san-jose-state-university-ca-pd,university-of-san-francisco-ca-pd,University of San Francisco CA PD,CA,school
+san-jose-state-university-ca-pd,upland-ca-pd,Upland CA PD,CA,pd
+san-jose-state-university-ca-pd,vacaville-ca-pd,Vacaville CA PD,CA,pd
+san-jose-state-university-ca-pd,ventura-county-ca-so,Ventura County CA SO,CA,so
+san-jose-state-university-ca-pd,ventura-county-district-attorneys-office-ca,Ventura County District Attorney's Office CA,CA,other
+san-jose-state-university-ca-pd,vernon-ca-pd,Vernon CA PD,CA,pd
+san-jose-state-university-ca-pd,visalia-ca-pd,Visalia CA PD,CA,pd
+san-jose-state-university-ca-pd,walnut-creek-ca-pd,Walnut Creek CA PD,CA,pd
+san-jose-state-university-ca-pd,west-sacramento-ca-pd,West Sacramento CA PD,CA,pd
+san-jose-state-university-ca-pd,whittier-ca-pd,Whittier CA PD,CA,pd
+san-jose-state-university-ca-pd,williams-ca-pd,Williams CA PD,CA,pd
+san-jose-state-university-ca-pd,willits-ca-pd,Willits CA PD,CA,pd
+san-jose-state-university-ca-pd,winters-ca-pd,Winters CA PD,CA,pd
+san-jose-state-university-ca-pd,woodlake-ca-pd,Woodlake CA PD,CA,pd
+san-jose-state-university-ca-pd,woodland-ca-pd,Woodland CA PD,CA,pd
+san-jose-state-university-ca-pd,yuba-county-ca-so,Yuba County CA SO,CA,so
+santa-clara-ca-pd,alameda-ca-pd,Alameda CA PD,CA,pd
+santa-clara-ca-pd,alameda-county-ca-so,Alameda County CA SO,CA,so
+santa-clara-ca-pd,alhambra-ca-pd,Alhambra CA PD,CA,pd
+santa-clara-ca-pd,amador-county-ca-so,Amador County CA Sheriff's Office,CA,so
+santa-clara-ca-pd,anaheim-ca-pd,Anaheim CA PD,CA,pd
+santa-clara-ca-pd,anderson-ca-pd,Anderson CA PD,CA,pd
+santa-clara-ca-pd,angels-camp-ca-pd,Angels Camp CA PD,CA,pd
+santa-clara-ca-pd,antioch-ca-pd,Antioch CA PD,CA,pd
+santa-clara-ca-pd,arcadia-ca-pd,Arcadia CA PD,CA,pd
+santa-clara-ca-pd,arvin-ca-pd,Arvin CA PD,CA,pd
+santa-clara-ca-pd,atherton-ca-pd,Atherton CA PD,CA,pd
+santa-clara-ca-pd,atwater-ca-pd,Atwater CA PD,CA,pd
+santa-clara-ca-pd,auburn-ca-pd,Auburn CA PD,CA,pd
+santa-clara-ca-pd,avenal-ca-pd,Avenal CA PD,CA,pd
+santa-clara-ca-pd,azusa-ca-pd,Azusa CA PD,CA,pd
+santa-clara-ca-pd,bakersfield-ca-pd,Bakersfield CA PD,CA,pd
+santa-clara-ca-pd,baldwin-park-ca-pd,Baldwin Park CA PD,CA,pd
+santa-clara-ca-pd,barstow-ca-pd,Barstow CA PD,CA,pd
+santa-clara-ca-pd,bear-valley-springs-ca-pd,Bear Valley Springs CA PD,CA,pd
+santa-clara-ca-pd,beaumont-ca-pd,Beaumont CA PD,CA,pd
+santa-clara-ca-pd,bell-ca-pd,Bell CA PD,CA,pd
+santa-clara-ca-pd,bell-gardens-ca-pd,Bell Gardens CA PD,CA,pd
+santa-clara-ca-pd,belmont-ca-pd,Belmont CA PD,CA,pd
+santa-clara-ca-pd,belvedere-ca-pd,Belvedere CA PD,CA,pd
+santa-clara-ca-pd,benicia-ca-pd,Benicia CA PD,CA,pd
+santa-clara-ca-pd,berkeley-ca-pd,Berkeley CA PD,CA,pd
+santa-clara-ca-pd,beverly-hills-ca-pd,Beverly Hills CA PD,CA,pd
+santa-clara-ca-pd,beverly-hills-unified-school-district-ca,Beverly Hills Unified School District CA,CA,school
+santa-clara-ca-pd,blue-lake-rancheria-tribal-pd,Blue Lake Rancheria Tribal PD,,pd
+santa-clara-ca-pd,blythe-ca-pd,Blythe CA PD,CA,pd
+santa-clara-ca-pd,brawley-ca-pd,Brawley CA PD,CA,pd
+santa-clara-ca-pd,brentwood-ca-pd,Brentwood CA PD,CA,pd
+santa-clara-ca-pd,brisbane-ca-pd,Brisbane CA PD,CA,pd
+santa-clara-ca-pd,buena-park-ca-pd,Buena Park CA PD,CA,pd
+santa-clara-ca-pd,burbank-airport-ca-pd,Burbank Airport CA PD,CA,pd
+santa-clara-ca-pd,burbank-ca-pd,Burbank CA PD,CA,pd
+santa-clara-ca-pd,burlingame-ca-pd,Burlingame CA PD,CA,pd
+santa-clara-ca-pd,ca-iipay-nation-of-santa-ysabel,CA Iipay Nation of Santa Ysabel,CA,other
+santa-clara-ca-pd,ca-napa-valley-college-campus,CA - Napa Valley College Campus,CA,other
+santa-clara-ca-pd,cal-fire,Cal Fire,,other
+santa-clara-ca-pd,cal-state-san-bernadino-ca-pd,Cal State San Bernadino CA PD,CA,pd
+santa-clara-ca-pd,calexico-ca-pd,Calexico CA PD,CA,pd
+santa-clara-ca-pd,california-department-of-corrections,California Department of Corrections,CA,other
+santa-clara-ca-pd,california-department-of-fish-wildlife-ca,California Department of Fish & Wildlife (CA),CA,other
+santa-clara-ca-pd,california-highway-patrol,California Highway Patrol,CA,other
+santa-clara-ca-pd,california-state-parks,California State Parks,CA,other
+santa-clara-ca-pd,california-state-university-long-beach-campus-pd,California State University Long Beach Campus PD,,pd
+santa-clara-ca-pd,calistoga-ca-pd,Calistoga CA PD,CA,pd
+santa-clara-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+santa-clara-ca-pd,capitola-ca-pd,Capitola CA PD,CA,pd
+santa-clara-ca-pd,carmel-ca-pd,Carmel CA PD,CA,pd
+santa-clara-ca-pd,cathedral-city-ca-pd,Cathedral City CA PD,CA,pd
+santa-clara-ca-pd,cerritos-college-ca-pd,Cerritos College CA PD,CA,school
+santa-clara-ca-pd,chaffey-college-ca-pd,Chaffey College PD (CA),CA,pd
+santa-clara-ca-pd,chino-ca-pd,Chino CA PD,CA,pd
+santa-clara-ca-pd,chula-vista-ca-pd,Chula Vista CA PD,CA,pd
+santa-clara-ca-pd,citrus-heights-ca-pd,Citrus Heights CA PD,CA,pd
+santa-clara-ca-pd,city-of-agoura-hills-ca-lasd,City of Agoura Hills CA (LASD),CA,other
+santa-clara-ca-pd,city-of-commerce-ca-lasd,City of Commerce CA (LASD),CA,other
+santa-clara-ca-pd,city-of-diamond-bar-ca-lasd,City of Diamond Bar CA (LASD),CA,other
+santa-clara-ca-pd,city-of-duarte-ca-lasd,City of Duarte CA (LASD),CA,other
+santa-clara-ca-pd,city-of-lemoore-ca,City of Lemoore CA,CA,other
+santa-clara-ca-pd,city-of-newman-ca-pd,City of Newman CA PD,CA,pd
+santa-clara-ca-pd,city-of-pico-rivera-ca-lasd,City of Pico Rivera CA (LASD),CA,other
+santa-clara-ca-pd,city-of-riverside-ca-pd,City of Riverside CA PD,CA,pd
+santa-clara-ca-pd,city-of-rosemead-ca-lasd,City of Rosemead CA (LASD),CA,other
+santa-clara-ca-pd,city-of-san-dimas-ca-lasd,City of San Dimas CA (LASD),CA,other
+santa-clara-ca-pd,city-of-santa-clarita-ca-lasd,City of Santa Clarita CA (LASD),CA,other
+santa-clara-ca-pd,city-of-south-el-monte-ca-lasd,City of South El Monte CA (LASD),CA,other
+santa-clara-ca-pd,city-of-walnut-ca-lasd,City of Walnut CA (LASD),CA,other
+santa-clara-ca-pd,city-of-west-hollywood-ca-lasd,City of West Hollywood CA (LASD),CA,other
+santa-clara-ca-pd,claremont-ca-pd,Claremont CA PD,CA,pd
+santa-clara-ca-pd,clayton-ca-pd,Clayton CA PD,CA,pd
+santa-clara-ca-pd,clearlake-ca-pd,Clearlake CA PD,CA,pd
+santa-clara-ca-pd,cloverdale-ca-pd,Cloverdale CA PD,CA,pd
+santa-clara-ca-pd,colma-ca-pd,Colma CA PD,CA,pd
+santa-clara-ca-pd,colton-ca-pd,Colton CA PD,CA,pd
+santa-clara-ca-pd,colusa-ca-pd,Colusa CA PD,CA,pd
+santa-clara-ca-pd,concord-ca-pd,Concord CA PD,CA,pd
+santa-clara-ca-pd,contra-costa-county-ca-so,Contra Costa County CA SO,CA,so
+santa-clara-ca-pd,corcoran-ca-pd,Corcoran CA PD,CA,pd
+santa-clara-ca-pd,corona-ca-pd,Corona CA PD,CA,pd
+santa-clara-ca-pd,coronado-ca-pd,Coronado CA PD,CA,pd
+santa-clara-ca-pd,costa-mesa-ca-pd,Costa Mesa CA PD,CA,pd
+santa-clara-ca-pd,cotati-ca-pd,Cotati CA PD,CA,pd
+santa-clara-ca-pd,covina-ca-pd,Covina CA PD,CA,pd
+santa-clara-ca-pd,csu-long-beach-ca-pd,CSU Long Beach PD (CA),CA,pd
+santa-clara-ca-pd,culver-city-ca-pd,Culver City CA PD,CA,pd
+santa-clara-ca-pd,cypress-ca-pd,Cypress CA PD,CA,pd
+santa-clara-ca-pd,daly-city-ca-pd,Daly City CA PD,CA,pd
+santa-clara-ca-pd,danville-ca-pd,Danville CA PD,CA,pd
+santa-clara-ca-pd,del-norte-county-ca-so,Del Norte County CA SO,CA,so
+santa-clara-ca-pd,delano-ca-pd,Delano CA PD,CA,pd
+santa-clara-ca-pd,desert-hot-springs-ca-pd,Desert Hot Springs CA PD,CA,pd
+santa-clara-ca-pd,dinuba-ca-pd,Dinuba CA PD,CA,pd
+santa-clara-ca-pd,dixon-ca-pd,Dixon CA PD,CA,pd
+santa-clara-ca-pd,downey-ca-pd,Downey PD CA,CA,pd
+santa-clara-ca-pd,dublin-ca-pd,Dublin CA PD,CA,pd
+santa-clara-ca-pd,east-bay-parks-ca-pd,East Bay Parks CA PD,CA,pd
+santa-clara-ca-pd,east-palo-alto-ca-pd,East Palo Alto CA PD,CA,pd
+santa-clara-ca-pd,el-centro-ca-pd,El Centro CA PD,CA,pd
+santa-clara-ca-pd,el-dorado-county-ca-so,El Dorado County CA SO,CA,so
+santa-clara-ca-pd,el-monte-ca-pd,El Monte CA PD,CA,pd
+santa-clara-ca-pd,el-segundo-ca-pd,El Segundo CA PD,CA,pd
+santa-clara-ca-pd,elk-grove-ca-pd,Elk Grove CA PD,CA,pd
+santa-clara-ca-pd,emeryville-ca-pd,Emeryville CA PD,CA,pd
+santa-clara-ca-pd,escalon-ca-pd,Escalon CA PD,CA,pd
+santa-clara-ca-pd,escondido-ca-pd,Escondido CA PD,CA,pd
+santa-clara-ca-pd,fairfield-ca-pd,Fairfield CA PD,CA,pd
+santa-clara-ca-pd,farmersville-ca-pd,Farmersville CA PD,CA,pd
+santa-clara-ca-pd,folsom-ca-pd,Folsom CA PD,CA,pd
+santa-clara-ca-pd,fontana-ca-pd,Fontana CA PD,CA,pd
+santa-clara-ca-pd,foothill-deanza-ca-pd,Foothill-DeAnza CA PD,CA,pd
+santa-clara-ca-pd,fort-bragg-ca-pd,Fort Bragg CA PD,CA,pd
+santa-clara-ca-pd,foster-city-ca-pd,Foster City CA PD,CA,pd
+santa-clara-ca-pd,fountain-valley-ca-pd,Fountain Valley CA PD,CA,pd
+santa-clara-ca-pd,fowler-ca-pd,Fowler CA PD,CA,pd
+santa-clara-ca-pd,fremont-ca-pd,Fremont CA PD,CA,pd
+santa-clara-ca-pd,fresno-ca-pd,Fresno CA PD,CA,pd
+santa-clara-ca-pd,fullerton-ca-pd,Fullerton CA PD,CA,pd
+santa-clara-ca-pd,galt-ca-pd,Galt CA PD,CA,pd
+santa-clara-ca-pd,garden-grove-ca-pd,Garden Grove CA PD,CA,pd
+santa-clara-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+santa-clara-ca-pd,glendale-ca-pd,Glendale CA PD,CA,pd
+santa-clara-ca-pd,glendora-ca-pd,Glendora (CA) PD,CA,pd
+santa-clara-ca-pd,greenfield-ca-pd,Greenfield CA PD,CA,pd
+santa-clara-ca-pd,grover-beach-ca-pd,Grover Beach CA PD,CA,pd
+santa-clara-ca-pd,gustine-ca-pd,Gustine PD CA,CA,pd
+santa-clara-ca-pd,hanford-ca-pd,Hanford CA PD,CA,pd
+santa-clara-ca-pd,hayward-ca-pd,Hayward CA PD,CA,pd
+santa-clara-ca-pd,healdsburg-ca-pd,Healdsburg CA PD,CA,pd
+santa-clara-ca-pd,hemet-ca-pd,Hemet CA PD,CA,pd
+santa-clara-ca-pd,hercules-ca-pd,Hercules CA PD,CA,pd
+santa-clara-ca-pd,hermosa-beach-ca-pd,Hermosa Beach PD CA,CA,pd
+santa-clara-ca-pd,hillsborough-ca-pd,Hillsborough CA PD,CA,pd
+santa-clara-ca-pd,hollister-ca-pd,Hollister CA PD,CA,pd
+santa-clara-ca-pd,humboldt-county-ca-so,Humboldt County CA SO,CA,so
+santa-clara-ca-pd,huntington-beach-ca-pd,Huntington Beach CA PD,CA,pd
+santa-clara-ca-pd,imperial-city-ca-pd,Imperial City CA PD,CA,pd
+santa-clara-ca-pd,imperial-county-ca-so,Imperial County CA SO,CA,so
+santa-clara-ca-pd,indio-ca-pd,Indio CA PD,CA,pd
+santa-clara-ca-pd,irvine-ca-pd,Irvine CA PD,CA,pd
+santa-clara-ca-pd,irwindale-ca-pd,Irwindale CA PD,CA,pd
+santa-clara-ca-pd,kerman-ca-pd,Kerman CA PD,CA,pd
+santa-clara-ca-pd,kern-county-ca-so,Kern County CA SO,CA,so
+santa-clara-ca-pd,kings-county-ca-das-office,Kings County CA DAs Office,CA,other
+santa-clara-ca-pd,kings-county-ca-so,Kings County CA SO,CA,so
+santa-clara-ca-pd,kingsburg-ca-pd,Kingsburg CA PD,CA,pd
+santa-clara-ca-pd,la-canada-flintridge-ca-lasd,La Canada Flintridge CA (LASD),CA,other
+santa-clara-ca-pd,la-habra-ca-pd,La Habra CA PD,CA,pd
+santa-clara-ca-pd,la-mesa-ca-pd,La Mesa CA PD,CA,pd
+santa-clara-ca-pd,la-verne-ca-pd,La Verne CA PD,CA,pd
+santa-clara-ca-pd,laguna-beach-ca-pd,Laguna Beach CA PD,CA,pd
+santa-clara-ca-pd,lake-county-ca-so,Lake County CA SO,CA,so
+santa-clara-ca-pd,lakeport-ca-pd,Lakeport CA PD,CA,pd
+santa-clara-ca-pd,lancaster-ca-pd,Lancaster CA PD,CA,pd
+santa-clara-ca-pd,lathrop-ca-pd,Lathrop CA PD,CA,pd
+santa-clara-ca-pd,lincoln-ca-pd,Lincoln CA PD,CA,pd
+santa-clara-ca-pd,lindsay-public-safety-department-ca,Lindsay Public Safety Department CA,CA,other
+santa-clara-ca-pd,livermore-ca-pd,Livermore CA PD,CA,pd
+santa-clara-ca-pd,lodi-ca-pd,Lodi CA PD,CA,pd
+santa-clara-ca-pd,lompoc-ca-pd,Lompoc CA PD,CA,pd
+santa-clara-ca-pd,los-alamitos-ca-pd,Los Alamitos PD CA,CA,pd
+santa-clara-ca-pd,los-altos-ca-pd,Los Altos CA PD,CA,pd
+santa-clara-ca-pd,los-angeles-ca-pd,Los Angeles CA PD,CA,pd
+santa-clara-ca-pd,los-angeles-county-ca-sd,Los Angeles County CA SD,CA,other
+santa-clara-ca-pd,los-angeles-port-police-ca,Los Angeles Port Police CA,CA,other
+santa-clara-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+santa-clara-ca-pd,madera-ca-pd,Madera CA PD,CA,pd
+santa-clara-ca-pd,madera-county-ca-so,Madera County SO CA,CA,so
+santa-clara-ca-pd,manteca-ca-pd,Manteca CA PD,CA,pd
+santa-clara-ca-pd,marin-county-ca-da,Marin County CA DA,CA,other
+santa-clara-ca-pd,marin-county-ca-so,Marin County CA SO,CA,so
+santa-clara-ca-pd,marina-ca-pd,Marina CA PD,CA,pd
+santa-clara-ca-pd,marysville-ca-pd,Marysville CA PD,CA,pd
+santa-clara-ca-pd,mcfarland-ca-pd,McFarland CA PD,CA,pd
+santa-clara-ca-pd,mendocino-county-ca-so,Mendocino County CA SO,CA,so
+santa-clara-ca-pd,mendota-ca-pd,Mendota CA PD,CA,pd
+santa-clara-ca-pd,menifee-ca-pd,Menifee CA PD,CA,pd
+santa-clara-ca-pd,menlo-park-ca-pd,Menlo Park CA PD,CA,pd
+santa-clara-ca-pd,merced-county-ca-so,Merced County CA SO,CA,so
+santa-clara-ca-pd,mill-valley-ca-pd,Mill Valley CA PD,CA,pd
+santa-clara-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+santa-clara-ca-pd,modoc-county-ca-so,Modoc County CA SO,CA,so
+santa-clara-ca-pd,monrovia-ca-pd,Monrovia CA PD,CA,pd
+santa-clara-ca-pd,montclair-ca-pd,Montclair CA PD,CA,pd
+santa-clara-ca-pd,monterey-ca-pd,Monterey CA PD,CA,pd
+santa-clara-ca-pd,monterey-county-district-attorneys-office,Monterey County District Attorney's Office,,other
+santa-clara-ca-pd,monterey-park-ca-pd,Monterey Park CA PD,CA,pd
+santa-clara-ca-pd,moraga-ca-pd,Moraga CA PD,CA,pd
+santa-clara-ca-pd,morgan-hill-ca-pd,Morgan Hill CA PD,CA,pd
+santa-clara-ca-pd,murrieta-ca-pd,Murrieta CA PD,CA,pd
+santa-clara-ca-pd,napa-ca-pd,Napa CA PD,CA,pd
+santa-clara-ca-pd,napa-county-ca-probation-department,Napa County (CA) Probation Department,CA,other
+santa-clara-ca-pd,napa-county-ca-so,Napa County CA SO,CA,so
+santa-clara-ca-pd,national-city-ca-pd,National City CA PD,CA,pd
+santa-clara-ca-pd,ncric,NCRIC,,other
+santa-clara-ca-pd,nevada-city-ca-pd,Nevada City CA PD,CA,pd
+santa-clara-ca-pd,nevada-county-ca-so,Nevada County CA SO,CA,so
+santa-clara-ca-pd,newark-ca-pd,Newark CA PD,CA,pd
+santa-clara-ca-pd,newport-beach-ca-pd,Newport Beach CA PD,CA,pd
+santa-clara-ca-pd,novato-ca-pd,Novato CA PD,CA,pd
+santa-clara-ca-pd,oakland-ca-pd,Oakland CA PD,CA,pd
+santa-clara-ca-pd,oakley-ca-pd,Oakley CA PD,CA,pd
+santa-clara-ca-pd,oceanside-ca-pd,Oceanside CA PD,CA,pd
+santa-clara-ca-pd,ontario-ca-pd,Ontario CA PD,CA,pd
+santa-clara-ca-pd,orange-ca-pd,Orange CA PD,CA,pd
+santa-clara-ca-pd,orange-county-ca-da-office,Orange County (CA) DA Office,CA,other
+santa-clara-ca-pd,orange-county-ca-so,Orange County SO CA,CA,so
+santa-clara-ca-pd,orange-cove-ca-pd,Orange Cove CA PD,CA,pd
+santa-clara-ca-pd,oroville-ca-pd,Oroville CA PD,CA,pd
+santa-clara-ca-pd,pacific-grove-ca-pd,Pacific Grove CA PD,CA,pd
+santa-clara-ca-pd,pacifica-ca-pd,Pacifica CA PD,CA,pd
+santa-clara-ca-pd,palm-springs-ca-pd,Palm Springs CA PD,CA,pd
+santa-clara-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+santa-clara-ca-pd,pasadena-ca-pd,Pasadena CA PD,CA,pd
+santa-clara-ca-pd,petaluma-ca-pd,Petaluma CA PD,CA,pd
+santa-clara-ca-pd,piedmont-ca-pd,Piedmont CA PD,CA,pd
+santa-clara-ca-pd,placentia-ca-pd,Placentia CA PD,CA,pd
+santa-clara-ca-pd,placer-county-ca-da-office,Placer County CA DA Office,CA,other
+santa-clara-ca-pd,placer-county-ca-so,Placer County CA SO,CA,so
+santa-clara-ca-pd,pleasant-hill-ca-pd,Pleasant Hill CA PD,CA,pd
+santa-clara-ca-pd,pleasanton-ca-pd,Pleasanton CA PD,CA,pd
+santa-clara-ca-pd,pomona-ca-pd,Pomona CA PD,CA,pd
+santa-clara-ca-pd,port-hueneme-ca-pd,Port Hueneme CA PD,CA,pd
+santa-clara-ca-pd,port-of-stockton-ca-pd,Port of Stockton CA PD,CA,pd
+santa-clara-ca-pd,porterville-ca-pd,Porterville CA PD,CA,pd
+santa-clara-ca-pd,redding-ca-pd,Redding PD - CA,CA,pd
+santa-clara-ca-pd,redlands-ca-pd,Redlands CA PD,CA,pd
+santa-clara-ca-pd,redondo-beach-ca-pd,Redondo Beach CA PD,CA,pd
+santa-clara-ca-pd,redwood-city-ca-pd,Redwood City CA PD,CA,pd
+santa-clara-ca-pd,reedley-ca-pd,Reedley CA PD,CA,pd
+santa-clara-ca-pd,rialto-ca-pd,Rialto PD CA,CA,pd
+santa-clara-ca-pd,richmond-ca-pd,Richmond CA PD,CA,pd
+santa-clara-ca-pd,ridgecrest-ca-pd,Ridgecrest CA PD,CA,pd
+santa-clara-ca-pd,rio-hondo-college-ca-pd,Rio Hondo College PD CA,CA,pd
+santa-clara-ca-pd,rio-vista-ca-pd,Rio Vista CA PD,CA,pd
+santa-clara-ca-pd,ripon-ca-pd,Ripon CA PD,CA,pd
+santa-clara-ca-pd,riv-co-arson-tf-ca-pd,RIV CO ARSON TF CA PD,CA,pd
+santa-clara-ca-pd,riverside-co-ca-dpss,Riverside Co CA DPSS,CA,other
+santa-clara-ca-pd,riverside-county-ca-district-attorney,Riverside County CA District Attorney,CA,other
+santa-clara-ca-pd,riverside-county-ca-so,Riverside County CA SO,CA,so
+santa-clara-ca-pd,rocklin-ca-pd,Rocklin CA PD,CA,pd
+santa-clara-ca-pd,rohnert-park-department-of-public-safety-ca,Rohnert Park Department of Public Safety (CA),CA,other
+santa-clara-ca-pd,roseville-ca-pd,Roseville CA PD,CA,pd
+santa-clara-ca-pd,sacramento-ca-da,Sacramento CA DA,CA,other
+santa-clara-ca-pd,sacramento-county-ca-so,Sacramento County CA SO,CA,so
+santa-clara-ca-pd,sacramento-county-parks-department-ca,Sacramento County Parks Department CA,CA,other
+santa-clara-ca-pd,salinas-ca-pd,Salinas CA PD,CA,pd
+santa-clara-ca-pd,san-benito-county-ca-so,San Benito County SO CA,CA,so
+santa-clara-ca-pd,san-bernardino-ca-pd,San Bernardino CA PD,CA,pd
+santa-clara-ca-pd,san-bernardino-community-college-ca-pd,San Bernardino Community College CA PD,CA,school
+santa-clara-ca-pd,san-bernardino-county-ca-human-services-law-enforcement,San Bernardino County CA Human Services [Law Enforcement],CA,other
+santa-clara-ca-pd,san-bernardino-county-ca-sd,San Bernardino County CA SD,CA,other
+santa-clara-ca-pd,san-bruno-ca-pd,San Bruno CA PD,CA,pd
+santa-clara-ca-pd,san-diego-ca-pd,San Diego CA PD,CA,pd
+santa-clara-ca-pd,san-diego-county-ca-so,San Diego County CA SO,CA,so
+santa-clara-ca-pd,san-diego-county-district-attorney,San Diego County District Attorney,,other
+santa-clara-ca-pd,san-diego-harbor-ca-pd,San Diego Harbor CA PD,CA,pd
+santa-clara-ca-pd,san-fernando-ca-pd,San Fernando CA PD,CA,pd
+santa-clara-ca-pd,san-francisco-ca-pd,San Francisco CA PD,CA,pd
+santa-clara-ca-pd,san-francisco-district-attorney-ca,San Francisco District Attorney CA,CA,other
+santa-clara-ca-pd,san-gabriel-ca-pd,San Gabriel CA PD,CA,pd
+santa-clara-ca-pd,san-joaquin-ca-da,San Joaquin CA DA,CA,other
+santa-clara-ca-pd,san-joaquin-county-ca-so,San Joaquin County CA SO,CA,so
+santa-clara-ca-pd,san-joaquin-delta-college-ca-pd,San Joaquin Delta College PD (CA),CA,pd
+santa-clara-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+santa-clara-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+santa-clara-ca-pd,san-jose-state-university-ca,San Jose State University CA,CA,school
+santa-clara-ca-pd,san-leandro-ca-pd,San Leandro CA PD,CA,pd
+santa-clara-ca-pd,san-luis-obispo-ca-pd,San Luis Obispo CA PD,CA,pd
+santa-clara-ca-pd,san-luis-obispo-county-ca-so,San Luis Obispo County (CA) Sheriff,CA,so
+santa-clara-ca-pd,san-mateo-ca-pd,San Mateo CA PD,CA,pd
+santa-clara-ca-pd,san-mateo-county-ca-so,San Mateo County CA SO,CA,so
+santa-clara-ca-pd,san-pablo-ca-pd,San Pablo CA PD,CA,pd
+santa-clara-ca-pd,san-pasqual-ca-pd,San Pasqual CA PD,CA,pd
+santa-clara-ca-pd,san-rafael-ca-pd,San Rafael CA PD,CA,pd
+santa-clara-ca-pd,san-ramon-ca-pd,San Ramon CA PD,CA,pd
+santa-clara-ca-pd,sand-city-ca-pd,Sand City CA PD,CA,pd
+santa-clara-ca-pd,sanger-ca-pd,Sanger CA PD,CA,pd
+santa-clara-ca-pd,santa-ana-ca-pd,Santa Ana CA PD,CA,pd
+santa-clara-ca-pd,santa-barbara-county-ca-so,Santa Barbara County CA SO,CA,so
+santa-clara-ca-pd,santa-barbara-county-district-attorney-ca,Santa Barbara County District Attorney CA,CA,other
+santa-clara-ca-pd,santa-clara-county-ca-so,Santa Clara County CA SO,CA,so
+santa-clara-ca-pd,santa-clara-da-ca,Santa Clara DA CA,CA,other
+santa-clara-ca-pd,santa-maria-ca-pd,Santa Maria CA PD,CA,pd
+santa-clara-ca-pd,santa-monica-ca-pd,Santa Monica CA PD,CA,pd
+santa-clara-ca-pd,santa-rosa-ca-pd,Santa Rosa CA PD,CA,pd
+santa-clara-ca-pd,sausalito-ca-pd,Sausalito CA PD,CA,pd
+santa-clara-ca-pd,seal-beach-ca-pd,Seal Beach CA PD,CA,pd
+santa-clara-ca-pd,seaside-ca-pd,Seaside CA PD,CA,pd
+santa-clara-ca-pd,selma-ca-pd,Selma CA PD,CA,pd
+santa-clara-ca-pd,sequoias-community-college-district-ca-pd,Sequoias Community College District CA PD,CA,school
+santa-clara-ca-pd,shasta-county-ca-so,Shasta County CA SO,CA,so
+santa-clara-ca-pd,sierra-madre-ca-pd,Sierra Madre CA PD,CA,pd
+santa-clara-ca-pd,simi-valley-ca-pd,Simi Valley CA PD,CA,pd
+santa-clara-ca-pd,solano-county-ca-so,Solano County CA SO,CA,so
+santa-clara-ca-pd,solano-county-da-ca,Solano County DA CA,CA,other
+santa-clara-ca-pd,soledad-ca-pd,Soledad CA PD,CA,pd
+santa-clara-ca-pd,sonoma-county-ca-so,Sonoma County CA SO,CA,so
+santa-clara-ca-pd,south-pasadena-ca-pd,South Pasadena CA PD,CA,pd
+santa-clara-ca-pd,south-san-francisco-ca-pd,South San Francisco CA PD,CA,pd
+santa-clara-ca-pd,st-helena-ca-pd,St. Helena CA PD,CA,pd
+santa-clara-ca-pd,stallion-springs-ca-pd,Stallion Springs CA PD,CA,pd
+santa-clara-ca-pd,stanford-university-ca-pd,Stanford University CA PD,CA,school
+santa-clara-ca-pd,stockton-ca-pd,Stockton CA PD,CA,pd
+santa-clara-ca-pd,suisun-city-ca-pd,Suisun City CA PD,CA,pd
+santa-clara-ca-pd,sunnyvale-ca-pd,Sunnyvale CA PD,CA,pd
+santa-clara-ca-pd,sutter-county-ca-so,Sutter County CA SO,CA,so
+santa-clara-ca-pd,taft-ca-pd,Taft CA PD,CA,pd
+santa-clara-ca-pd,tehachapi-ca-pd,Tehachapi CA PD,CA,pd
+santa-clara-ca-pd,tehama-county-ca-so,Tehama County CA SO,CA,so
+santa-clara-ca-pd,tiburon-ca-pd,Tiburon CA PD,CA,pd
+santa-clara-ca-pd,town-of-woodside-ca-smcso,Town of Woodside CA (SMCSO),CA,other
+santa-clara-ca-pd,tracy-ca-pd,Tracy CA PD,CA,pd
+santa-clara-ca-pd,trinity-county-ca-so,Trinity County SO CA,CA,so
+santa-clara-ca-pd,truckee-ca-pd,Truckee CA PD,CA,pd
+santa-clara-ca-pd,tulare-ca-pd,Tulare CA PD,CA,pd
+santa-clara-ca-pd,tulare-county-ca-so,Tulare County CA SO,CA,so
+santa-clara-ca-pd,turlock-ca-pd,Turlock CA PD,CA,pd
+santa-clara-ca-pd,tustin-ca-pd,Tustin CA PD,CA,pd
+santa-clara-ca-pd,ukiah-ca-pd,Ukiah CA PD,CA,pd
+santa-clara-ca-pd,union-city-ca-pd,Union City CA PD,CA,pd
+santa-clara-ca-pd,university-of-ca-santa-barbara-ca-pd,University of CA - Santa Barbara CA PD,CA,school
+santa-clara-ca-pd,university-of-california,University of California,,school
+santa-clara-ca-pd,upland-ca-pd,Upland CA PD,CA,pd
+santa-clara-ca-pd,vacaville-ca-pd,Vacaville CA PD,CA,pd
+santa-clara-ca-pd,vallejo-ca-pd,Vallejo CA PD,CA,pd
+santa-clara-ca-pd,ventura-ca-pd,Ventura CA PD,CA,pd
+santa-clara-ca-pd,ventura-county-ca-so,Ventura County CA SO,CA,so
+santa-clara-ca-pd,ventura-county-district-attorneys-office-ca,Ventura County District Attorney's Office CA,CA,other
+santa-clara-ca-pd,vernon-ca-pd,Vernon CA PD,CA,pd
+santa-clara-ca-pd,visalia-ca-pd,Visalia CA PD,CA,pd
+santa-clara-ca-pd,walnut-creek-ca-pd,Walnut Creek CA PD,CA,pd
+santa-clara-ca-pd,wasco-ca-pd,CA - Wasco PD,CA,pd
+santa-clara-ca-pd,watsonville-ca-pd,Watsonville CA PD,CA,pd
+santa-clara-ca-pd,west-covina-ca-pd,West Covina CA PD,CA,pd
+santa-clara-ca-pd,west-sacramento-ca-pd,West Sacramento CA PD,CA,pd
+santa-clara-ca-pd,west-valley-mission-college-dist-campus-ca,West Valley Mission College Dist Campus (CA),CA,other
+santa-clara-ca-pd,westminster-ca-pd,Westminster CA PD,CA,pd
+santa-clara-ca-pd,westmorland-ca-pd,Westmorland CA PD,CA,pd
+santa-clara-ca-pd,wheatland-ca-pd,Wheatland CA PD,CA,pd
+santa-clara-ca-pd,whittier-ca-pd,Whittier CA PD,CA,pd
+santa-clara-ca-pd,williams-ca-pd,Williams CA PD,CA,pd
+santa-clara-ca-pd,willits-ca-pd,Willits CA PD,CA,pd
+santa-clara-ca-pd,winters-ca-pd,Winters CA PD,CA,pd
+santa-clara-ca-pd,woodlake-ca-pd,Woodlake CA PD,CA,pd
+santa-clara-ca-pd,woodland-ca-pd,Woodland CA PD,CA,pd
+santa-clara-ca-pd,yolo-county-ca-so,Yolo County CA SO,CA,so
+santa-clara-ca-pd,yreka-ca-pd,Yreka CA PD,CA,pd
+santa-clara-ca-pd,yuba-city-ca-pd,Yuba City CA PD,CA,pd
+santa-clara-ca-pd,yuba-county-ca-so,Yuba County CA SO,CA,so
+sunnyvale-ca-pd,benicia-ca-pd,Benicia CA PD,CA,pd
+sunnyvale-ca-pd,california-highway-patrol,California Highway Patrol,CA,other
+sunnyvale-ca-pd,campbell-ca-pd,Campbell CA PD,CA,pd
+sunnyvale-ca-pd,foothill-deanza-ca-pd,Foothill-DeAnza CA PD,CA,pd
+sunnyvale-ca-pd,gilroy-ca-pd,Gilroy CA PD,CA,pd
+sunnyvale-ca-pd,los-altos-ca-pd,Los Altos CA PD,CA,pd
+sunnyvale-ca-pd,los-gatos-ca,Los Gatos CA,CA,other
+sunnyvale-ca-pd,mill-valley-ca-pd,Mill Valley CA PD,CA,pd
+sunnyvale-ca-pd,milpitas-ca-pd,Milpitas CA PD,CA,pd
+sunnyvale-ca-pd,morgan-hill-ca-pd,Morgan Hill CA PD,CA,pd
+sunnyvale-ca-pd,ncric,NCRIC,,other
+sunnyvale-ca-pd,palo-alto-ca-pd,Palo Alto CA PD,CA,pd
+sunnyvale-ca-pd,rohnert-park-department-of-public-safety-ca,Rohnert Park Department of Public Safety (CA),CA,other
+sunnyvale-ca-pd,sacramento-ca-da,Sacramento CA DA,CA,other
+sunnyvale-ca-pd,san-francisco-ca-pd,San Francisco CA PD,CA,pd
+sunnyvale-ca-pd,san-jose-ca-pd,San Jose CA PD,CA,pd
+sunnyvale-ca-pd,san-jose-evergreen-community-college-campus-pd-ca,San Jose - Evergreen Community College Campus PD CA,CA,school
+sunnyvale-ca-pd,san-jose-state-university-ca,San Jose State University CA,CA,school
+sunnyvale-ca-pd,san-mateo-county-ca-so,San Mateo County CA SO,CA,so
+sunnyvale-ca-pd,santa-ana-ca-pd,Santa Ana CA PD,CA,pd
+sunnyvale-ca-pd,santa-clara-ca-pd,Santa Clara CA PD,CA,pd
+sunnyvale-ca-pd,santa-clara-county-ca-so,Santa Clara County CA SO,CA,so
+sunnyvale-ca-pd,turlock-ca-pd,Turlock CA PD,CA,pd
+sunnyvale-ca-pd,vacaville-ca-pd,Vacaville CA PD,CA,pd
+sunnyvale-ca-pd,west-valley-mission-college-dist-campus-ca,West Valley Mission College Dist Campus (CA),CA,other
+sunnyvale-ca-pd,yreka-ca-pd,Yreka CA PD,CA,pd

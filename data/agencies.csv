@@ -1,0 +1,17 @@
+agency_id,agency,type,inactive,portal_cameras,plates_30d,searches_30d,hotlist_hits_30d,population_served,shares_with,shares_outside_ca,receives_from
+campbell-ca-pd,Campbell CA PD,pd,False,19,529073,482,3508,42848,324,0,114
+foothill-deanza-ca-pd,Foothill-DeAnza CA PD,pd,False,3,0,2,0,0,0,0,131
+gilroy-ca-pd,Gilroy CA PD,pd,False,58,637606,317,9437,58561,323,0,154
+los-altos-ca-pd,Los Altos CA PD,pd,False,26,346870,45,890,30736,37,0,145
+los-gatos-ca-pd,Los Gatos CA PD,pd,False,17,488565,103,1640,32773,16,0,0
+monte-sereno-ca-pd,Monte Sereno CA PD,pd,False,20,159720,0,336,3459,15,0,0
+morgan-hill-ca-pd,Morgan Hill CA PD,pd,False,68,439469,420,5744,45152,35,0,128
+mountain-view-ca-pd,Mountain View CA PD,pd,False,16,0,0,0,82363,0,0,0
+palo-alto-ca-pd,Palo Alto CA PD,pd,False,31,687815,277,1740,67231,63,0,104
+san-jose-ca-pd,San Jose CA PD,pd,False,514,2930940,3460,168200,990054,313,0,150
+san-jose-state-university-ca-pd,San Jose State University CA PD,school,False,15,0,32,0,0,156,0,138
+santa-clara-ca-pd,Santa Clara CA PD,pd,False,55,1150401,1100,8943,129239,352,0,162
+santa-clara-county-ca-so,Santa Clara County CA SO,so,False,69,386593,0,315,1927470,0,0,124
+saratoga-ca-pd,Saratoga CA PD,pd,False,0,0,0,0,30335,0,0,0
+stanford-university-ca-pd,Stanford University CA PD,school,False,1,0,0,0,0,0,0,98
+sunnyvale-ca-pd,Sunnyvale CA PD,pd,False,20,647444,994,1768,153455,26,0,122

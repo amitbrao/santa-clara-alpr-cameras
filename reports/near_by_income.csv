@@ -1,0 +1,11 @@
+area,income_fifth,label,income_range,residents,pct_near_camera
+Santa Clara County,1,Lowest fifth,$19k–$109k,373727,68.3
+Santa Clara County,2,Second,$110k–$146k,371926,54.1
+Santa Clara County,3,Middle,$146k–$183k,374174,42.7
+Santa Clara County,4,Fourth,$183k–$233k,374698,40.3
+Santa Clara County,5,Highest fifth,$233k–$250k,375061,35.5
+San Jose,1,Lowest fifth,$19k–$96k,190132,76.7
+San Jose,2,Second,$96k–$128k,189132,58.8
+San Jose,3,Middle,$128k–$160k,189957,54.1
+San Jose,4,Fourth,$161k–$200k,190588,42.6
+San Jose,5,Highest fifth,$201k–$250k,191075,32.9
