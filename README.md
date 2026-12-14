@@ -14,7 +14,7 @@ This project doesn't take a side. It measures three things:
 3. **How police say the data is used:** figures and sharing lists from the agencies' own Flock
    transparency portals.
 
-It includes an **interactive Streamlit dashboard** (`app.py`); see [The dashboard](#the-dashboard).
+**[▶ Open the interactive dashboard](https://santa-clara-alpr.streamlit.app/)** · built with Streamlit and Plotly
 
 ![Map of license-plate cameras over neighborhood income](reports/figures/camera_map.png)
 
@@ -166,7 +166,7 @@ distance.
 
 ## The dashboard
 
-The Streamlit app (`app.py`) has five tabs:
+The Streamlit app (`app.py`) is live at **[santa-clara-alpr.streamlit.app](https://santa-clara-alpr.streamlit.app/)**. It has five tabs:
 
 - **Map:** every camera over neighborhood income. You can zoom to a city and filter to Flock only.
 - **Neighborhoods:** the income and race/ethnicity comparisons, with a slider for what counts as
@@ -200,6 +200,7 @@ python scripts/prepare_data.py
 
 1. Sign in at [share.streamlit.io](https://share.streamlit.io) with this GitHub account.
 2. Click **Create app**, then choose this repository, the `main` branch, and `app.py`.
+3. Deploy. The app gets a public `*.streamlit.app` address.
 
 ## Project layout
 
